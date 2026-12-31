@@ -1,0 +1,12 @@
+/** A sensible (not perfect) autoplayer used by the balance simulation and the end-to-end test bot. */
+import { G } from '../core/state';
+import type { Battle, InsightKind } from './logic';
+export function autoTurn(b: Battle, acc: number) {
+  const u = b.cur, F = b.liveF, sk = b.skillsOf(u).filter(s => b.cost(u, s) <= u.sp && !(u.st.silence)); const low = b.live.filter(h => h.hp < h.mhp * .45), dead = b.heroes.filter(h => h.ko);
+  const boss = F.find(f => f.boss), brk = F.find(f => f.broken); if (b.insightCd === 0 && (F.some(f => f.veil === 1) || (boss && b.round % 3 === 0) || b.heroes.some(h => h.erased))) { const g = Math.random() < acc ? 2 : Math.random() < .6 ? 1 : 0; const kinds: InsightKind[] = ['math', 'science', 'english', 'social', 'practical']; return b.insight(kinds[Math.floor(Math.random() * 5)], g as any, boss ?? F[0]); }
+  const it = (id: string) => (G.inv[id] ?? 0) > 0; if (dead.length) { const r = sk.find(s => s.revive); if (r) return b.act({ k: 'skill', id: r.id, to: dead[0], boost: 0 }); if (it('revive')) return b.act({ k: 'item', id: 'revive', to: dead[0] }); }
+  if (low.length) { const h = sk.filter(s => s.heal && !s.ult).sort((a, c) => c.heal! - a.heal!); const p = low.length > 1 ? h.find(s => s.tg === 'party') : h.find(s => s.tg === 'ally' || s.tg === 'party'); if (p) return b.act({ k: 'skill', id: p.id, to: low[0], boost: 0 }); for (const id of ['potion2', 'potion']) if (it(id)) return b.act({ k: 'item', id, to: low[0] }); }
+  if (F.some(f => f.tele) && u.hp < u.mhp * .55) return b.act({ k: 'defend' }); if (u.ult >= 100 && (boss || F.length > 1)) { const id = u.id + '7'; return b.act({ k: 'skill', id, to: brk ?? boss ?? F[0], boost: 0 }); }
+  const T = brk ?? F.slice().sort((a, c) => a.knots - c.knots)[0]; const boost = brk ? Math.min(3, u.ink) : T.knots <= u.ink + 1 && u.ink ? Math.min(u.ink, T.knots - 1, 3) : u.ink >= 5 ? 1 : 0; const dmg = sk.filter(s => s.pw && s.el); const val = (s: any) => s.pw * (s.hits ?? 1) * (s.tg === 'all' ? Math.min(3, F.length) : 1) * (T.weak.includes(s.el) ? 1.5 : 1) * (s.mag ? b.stat(u, 'mag') : b.stat(u, 'atk')); dmg.sort((a, c) => val(c) - val(a));
+  const w = b.weapons(u).find(x => T.known.includes(x)) ?? b.weapons(u).find(x => T.weak.includes(x) && Math.random() < .5) ?? b.weapons(u)[0]; const k = dmg.find(s => T.weak.includes(s.el!)) ?? dmg[0]; if (k && (brk || boss || u.sp > u.msp * .35)) return b.act({ k: 'skill', id: k.id, to: T, boost }); return b.act({ k: 'attack', el: w, to: T, boost });
+}

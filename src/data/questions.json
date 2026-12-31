@@ -1,0 +1,5811 @@
+{
+ "version": 1,
+ "note": "일반적인 초등 5~6학년 수준에 맞추어 만든 문항입니다. 단원 이름은 찾기 쉽게 붙인 것이며, 국가 교육과정 성취기준과의 공식 연계를 검증한 것이 아닙니다.",
+ "questions": [
+  {
+   "id": "mat-001",
+   "subject": "math",
+   "grade": 5,
+   "unit": "자연수의 혼합 계산",
+   "objective": "계산 순서를 지켜 값을 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "여관 숙박비는 한 사람에 12닢이다. 네 사람이 묵고 3닢짜리 수프를 네 그릇 시켰다가 10닢을 깎았다. 모두 얼마를 내야 할까?",
+   "explanation": "(12+3)×4-10 = 60-10 = 50닢이다. 한 사람 몫을 먼저 묶으면 계산이 쉽다.",
+   "hint": "한 사람이 쓰는 돈을 먼저 구해 보자.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 50
+  },
+  {
+   "id": "mat-002",
+   "subject": "math",
+   "grade": 5,
+   "unit": "자연수의 혼합 계산",
+   "objective": "괄호가 있는 식을 계산한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "봉인문에 새겨진 식 “72 ÷ (3 + 5) × 2”의 값은?",
+   "explanation": "괄호 3+5=8을 먼저, 그다음 왼쪽부터 72÷8=9, 9×2=18이다.",
+   "hint": "괄호를 먼저, 곱셈과 나눗셈은 왼쪽부터 차례로 계산한다.",
+   "tags": [
+    "number"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "18",
+    "4.5",
+    "58",
+    "34"
+   ],
+   "answer": "18"
+  },
+  {
+   "id": "mat-003",
+   "subject": "math",
+   "grade": 5,
+   "unit": "약수와 배수",
+   "objective": "최소공배수를 활용한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "동쪽 종은 6분마다, 서쪽 종은 8분마다 울린다. 방금 두 종이 함께 울렸다면 몇 분 뒤에 다시 함께 울릴까?",
+   "explanation": "6과 8의 최소공배수는 24이다. 24분 뒤에 처음으로 다시 만난다.",
+   "hint": "6의 배수와 8의 배수를 늘어놓고 처음 같아지는 수를 찾아보자.",
+   "tags": [
+    "pattern"
+   ],
+   "gameplay": "insight",
+   "answer": 24
+  },
+  {
+   "id": "mat-004",
+   "subject": "math",
+   "grade": 5,
+   "unit": "약수와 배수",
+   "objective": "최대공약수를 활용한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "물약 36병과 붕대 48개를 남김없이 똑같이 나누어 최대한 많은 꾸러미를 만들려고 한다. 꾸러미는 몇 개일까?",
+   "explanation": "36과 48의 최대공약수는 12이다. 한 꾸러미에 물약 3병, 붕대 4개가 들어간다.",
+   "hint": "36과 48을 모두 나누어떨어지게 하는 가장 큰 수를 찾자.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 12
+  },
+  {
+   "id": "mat-005",
+   "subject": "math",
+   "grade": 5,
+   "unit": "약수와 배수",
+   "objective": "약수를 찾는다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "다음 중 24의 약수가 아닌 수는?",
+   "explanation": "24 = 6×4 = 8×3 = 12×2이다. 9로 나누면 나머지가 6이다.",
+   "hint": "24를 나누어 보고 나머지가 생기는 수를 찾자.",
+   "tags": [
+    "number"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "9",
+    "6",
+    "8",
+    "12"
+   ],
+   "answer": "9"
+  },
+  {
+   "id": "mat-006",
+   "subject": "math",
+   "grade": 5,
+   "unit": "약수와 배수",
+   "objective": "배수의 성질을 이해한다",
+   "difficulty": 2,
+   "type": "tf",
+   "question": "“4의 배수이면서 6의 배수인 수는 언제나 24의 배수이다.” 이 비문은 옳을까?",
+   "explanation": "12는 4의 배수이면서 6의 배수이지만 24의 배수는 아니다. 공배수는 최소공배수 12의 배수이다.",
+   "hint": "12를 넣어 확인해 보자.",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "O",
+    "X"
+   ],
+   "answer": "X"
+  },
+  {
+   "id": "mat-007",
+   "subject": "math",
+   "grade": 5,
+   "unit": "규칙과 대응",
+   "objective": "대응 관계를 식으로 나타낸다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "탑의 층수를 □, 계단 수를 △라고 하자. 1층 15개, 2층 30개, 3층 45개라면 둘의 관계는?",
+   "explanation": "층수가 1 늘 때 계단은 15개씩 늘고, 1층일 때 15개이므로 층수에 15를 곱한다.",
+   "hint": "1층, 2층, 3층 값을 식에 넣어 확인해 보자.",
+   "tags": [
+    "pattern"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "△ = □ × 15",
+    "△ = □ + 15",
+    "△ = □ ÷ 15",
+    "△ = 15 - □"
+   ],
+   "answer": "△ = □ × 15"
+  },
+  {
+   "id": "mat-008",
+   "subject": "math",
+   "grade": 5,
+   "unit": "규칙과 대응",
+   "objective": "규칙을 찾아 수를 예측한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "벽돌 무늬가 첫째 줄 1개, 둘째 줄 4개, 셋째 줄 9개, 넷째 줄 16개로 놓였다. 일곱째 줄은 몇 개일까?",
+   "explanation": "줄 번호를 두 번 곱한 수이다. 7×7 = 49.",
+   "hint": "1=1×1, 4=2×2, 9=3×3이다.",
+   "tags": [
+    "pattern"
+   ],
+   "gameplay": "insight",
+   "answer": 49
+  },
+  {
+   "id": "mat-009",
+   "subject": "math",
+   "grade": 5,
+   "unit": "규칙과 대응",
+   "objective": "규칙을 찾아 수를 예측한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "고대 자물쇠의 수가 3, 7, 11, 15, …로 이어진다. 열 번째 수는?",
+   "explanation": "4씩 커지므로 열 번째 수는 3 + 4×9 = 39이다.",
+   "hint": "열 번째까지 4를 몇 번 더하는지 세어 보자.",
+   "tags": [
+    "pattern"
+   ],
+   "gameplay": "insight",
+   "answer": 39
+  },
+  {
+   "id": "mat-010",
+   "subject": "math",
+   "grade": 5,
+   "unit": "약분과 통분",
+   "objective": "분수의 크기를 비교한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "세 물통에 물이 각각 2/3, 3/4, 5/8만큼 차 있다. 가장 많이 찬 물통은?",
+   "explanation": "분모를 24로 통분하면 16/24, 18/24, 15/24이다. 3/4이 가장 크다.",
+   "hint": "24를 공통분모로 바꾸어 보자.",
+   "tags": [
+    "fraction"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "3/4",
+    "2/3",
+    "5/8",
+    "모두 같다"
+   ],
+   "answer": "3/4"
+  },
+  {
+   "id": "mat-011",
+   "subject": "math",
+   "grade": 5,
+   "unit": "약분과 통분",
+   "objective": "기약분수를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "18/24을 기약분수로 나타내면?",
+   "explanation": "18과 24의 최대공약수 6으로 나누면 3/4이다.",
+   "hint": "분자와 분모를 더 이상 나눌 수 없을 때까지 나누자.",
+   "tags": [
+    "fraction"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "3/4",
+    "9/12",
+    "6/8",
+    "2/3"
+   ],
+   "answer": "3/4"
+  },
+  {
+   "id": "mat-012",
+   "subject": "math",
+   "grade": 5,
+   "unit": "분수의 덧셈과 뺄셈",
+   "objective": "분모가 다른 분수를 더한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "약초 가루 1/2통과 1/3통을 합치면 모두 몇 통일까?",
+   "explanation": "3/6 + 2/6 = 5/6이다. 분모끼리 더하면 안 된다.",
+   "hint": "두 분수의 분모를 6으로 맞추자.",
+   "tags": [
+    "fraction"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "5/6통",
+    "2/5통",
+    "1/6통",
+    "1통"
+   ],
+   "answer": "5/6통"
+  },
+  {
+   "id": "mat-013",
+   "subject": "math",
+   "grade": 5,
+   "unit": "분수의 덧셈과 뺄셈",
+   "objective": "분모가 다른 분수를 뺀다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "기름이 7/8통 있었는데 등불을 켜느라 1/4통을 썼다. 남은 기름은?",
+   "explanation": "1/4 = 2/8이므로 7/8 - 2/8 = 5/8이다.",
+   "hint": "1/4을 분모가 8인 분수로 바꾸어 보자.",
+   "tags": [
+    "fraction"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "5/8통",
+    "6/4통",
+    "3/4통",
+    "1/2통"
+   ],
+   "answer": "5/8통"
+  },
+  {
+   "id": "mat-014",
+   "subject": "math",
+   "grade": 5,
+   "unit": "다각형의 둘레와 넓이",
+   "objective": "직사각형의 넓이를 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "가로 14 m, 세로 9 m인 직사각형 밭의 넓이는 몇 m²일까?",
+   "explanation": "직사각형의 넓이는 가로 × 세로이므로 14 × 9 = 126 m²이다.",
+   "hint": "가로와 세로를 곱하자.",
+   "tags": [
+    "area"
+   ],
+   "gameplay": "insight",
+   "answer": 126,
+   "diagram": "rect:14,9"
+  },
+  {
+   "id": "mat-015",
+   "subject": "math",
+   "grade": 5,
+   "unit": "다각형의 둘레와 넓이",
+   "objective": "삼각형의 넓이를 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "돛은 밑변 6 m, 높이 5 m인 삼각형이다. 돛의 넓이는 몇 m²일까?",
+   "explanation": "삼각형의 넓이는 밑변 × 높이 ÷ 2이므로 6×5÷2 = 15 m²이다.",
+   "hint": "같은 삼각형 두 개를 붙이면 평행사변형이 된다.",
+   "tags": [
+    "area"
+   ],
+   "gameplay": "insight",
+   "answer": 15,
+   "diagram": "tri:6,5"
+  },
+  {
+   "id": "mat-016",
+   "subject": "math",
+   "grade": 5,
+   "unit": "다각형의 둘레와 넓이",
+   "objective": "사다리꼴의 넓이를 구한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "다리의 옆면은 윗변 4 m, 아랫변 10 m, 높이 6 m인 사다리꼴이다. 넓이는 몇 m²일까?",
+   "explanation": "(윗변+아랫변)×높이÷2 = (4+10)×6÷2 = 42 m²이다.",
+   "hint": "두 변의 합에 높이를 곱한 뒤 반으로 나누자.",
+   "tags": [
+    "area"
+   ],
+   "gameplay": "insight",
+   "answer": 42
+  },
+  {
+   "id": "mat-017",
+   "subject": "math",
+   "grade": 5,
+   "unit": "다각형의 둘레와 넓이",
+   "objective": "마름모의 넓이를 구한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "두 대각선의 길이가 8 cm와 10 cm인 마름모 방패 장식의 넓이는 몇 cm²일까?",
+   "explanation": "마름모의 넓이는 두 대각선의 곱을 2로 나눈다. 8×10÷2 = 40 cm²이다.",
+   "hint": "마름모를 둘러싼 직사각형의 절반이다.",
+   "tags": [
+    "area"
+   ],
+   "gameplay": "insight",
+   "answer": 40
+  },
+  {
+   "id": "mat-018",
+   "subject": "math",
+   "grade": 5,
+   "unit": "다각형의 둘레와 넓이",
+   "objective": "정다각형의 둘레를 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "한 변이 7 m인 정육각형 광장에 밧줄을 한 바퀴 두르려면 밧줄은 몇 m 필요할까?",
+   "explanation": "정육각형은 변이 6개이고 길이가 모두 같다. 7×6 = 42 m이다.",
+   "hint": "정육각형의 변은 몇 개일까?",
+   "tags": [
+    "area"
+   ],
+   "gameplay": "insight",
+   "answer": 42
+  },
+  {
+   "id": "mat-019",
+   "subject": "math",
+   "grade": 5,
+   "unit": "수의 범위와 어림하기",
+   "objective": "올림을 활용한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "137명이 강을 건너야 한다. 나룻배 한 척에 10명까지 탈 수 있다면 배는 최소 몇 척 필요할까?",
+   "explanation": "13척이면 130명만 탄다. 남은 7명도 타야 하므로 올림하여 14척이 필요하다.",
+   "hint": "남는 사람도 배에 타야 한다.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 14
+  },
+  {
+   "id": "mat-020",
+   "subject": "math",
+   "grade": 5,
+   "unit": "수의 범위와 어림하기",
+   "objective": "이상, 이하, 초과, 미만을 구별한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "성문 앞 표지판: “무게 40 kg 초과 65 kg 이하인 짐만 통과.” 통과할 수 있는 짐은?",
+   "explanation": "초과는 그 수를 포함하지 않고, 이하는 그 수를 포함한다. 65 kg은 통과, 40 kg은 통과하지 못한다.",
+   "hint": "“이하”는 그 수를 포함할까?",
+   "tags": [
+    "reading"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "65 kg",
+    "40 kg",
+    "66 kg",
+    "39 kg"
+   ],
+   "answer": "65 kg"
+  },
+  {
+   "id": "mat-021",
+   "subject": "math",
+   "grade": 5,
+   "unit": "수의 범위와 어림하기",
+   "objective": "반올림을 한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "금화 4736닢을 반올림하여 백의 자리까지 나타내면?",
+   "explanation": "백의 자리 아래 숫자인 십의 자리가 3이므로 버린다. 4700이다.",
+   "hint": "십의 자리 숫자가 5보다 작은지 살펴보자.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 4700
+  },
+  {
+   "id": "mat-022",
+   "subject": "math",
+   "grade": 5,
+   "unit": "분수의 곱셈",
+   "objective": "분수와 자연수의 곱을 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "물약 한 병을 만들 때 꿀이 2/5컵 든다. 물약 15병을 만들려면 꿀은 몇 컵 필요할까?",
+   "explanation": "2/5 × 15 = 30/5 = 6컵이다.",
+   "hint": "15를 5로 나눈 뒤 2를 곱해도 된다.",
+   "tags": [
+    "fraction"
+   ],
+   "gameplay": "insight",
+   "answer": 6
+  },
+  {
+   "id": "mat-023",
+   "subject": "math",
+   "grade": 5,
+   "unit": "분수의 곱셈",
+   "objective": "부분의 부분을 구한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "밭의 3/4에 밀을 심었고, 그 밀밭의 2/3를 거두었다. 거둔 부분은 밭 전체의 얼마일까?",
+   "explanation": "3/4의 2/3는 3/4 × 2/3 = 6/12 = 1/2이다.",
+   "hint": "“~의”는 곱셈으로 나타낸다.",
+   "tags": [
+    "fraction"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "1/2",
+    "5/7",
+    "1/12",
+    "5/12"
+   ],
+   "answer": "1/2"
+  },
+  {
+   "id": "mat-024",
+   "subject": "math",
+   "grade": 5,
+   "unit": "합동과 대칭",
+   "objective": "선대칭도형을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "다음 중 선대칭도형이 아닌 것은?",
+   "explanation": "일반적인 평행사변형은 어떻게 접어도 완전히 겹치지 않는다. 대신 점대칭도형이다.",
+   "hint": "반으로 접어 겹쳐지는지 상상해 보자.",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "평행사변형(직사각형·마름모가 아닌 것)",
+    "정삼각형",
+    "이등변삼각형",
+    "원"
+   ],
+   "answer": "평행사변형(직사각형·마름모가 아닌 것)"
+  },
+  {
+   "id": "mat-025",
+   "subject": "math",
+   "grade": 5,
+   "unit": "합동과 대칭",
+   "objective": "합동인 도형의 성질을 안다",
+   "difficulty": 1,
+   "type": "tf",
+   "question": "“합동인 두 도형은 대응하는 변의 길이와 대응하는 각의 크기가 서로 같다.” 석판의 이 문장은 옳을까?",
+   "explanation": "합동은 모양과 크기가 똑같아 포개었을 때 완전히 겹치는 것이므로 대응변과 대응각이 모두 같다.",
+   "hint": "포개었을 때 완전히 겹친다는 뜻을 생각하자.",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "O",
+    "X"
+   ],
+   "answer": "O"
+  },
+  {
+   "id": "mat-026",
+   "subject": "math",
+   "grade": 5,
+   "unit": "소수의 곱셈",
+   "objective": "소수의 곱을 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "밧줄 1 m의 값은 2.5닢이다. 밧줄 3.6 m의 값은 몇 닢일까?",
+   "explanation": "2.5 × 3.6 = 9이다. 25×36=900이고 소수점 아래 자리가 모두 두 자리이므로 9.00이다.",
+   "hint": "25 × 36을 먼저 구한 뒤 소수점을 옮기자.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 9
+  },
+  {
+   "id": "mat-027",
+   "subject": "math",
+   "grade": 5,
+   "unit": "소수의 곱셈",
+   "objective": "곱의 소수점 위치를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "0.48 × 100의 값은?",
+   "explanation": "100을 곱하면 소수점이 오른쪽으로 두 칸 옮겨진다.",
+   "hint": "0이 두 개이면 소수점은 몇 칸 옮길까?",
+   "tags": [
+    "number"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "48",
+    "4.8",
+    "480",
+    "0.048"
+   ],
+   "answer": "48"
+  },
+  {
+   "id": "mat-028",
+   "subject": "math",
+   "grade": 5,
+   "unit": "직육면체",
+   "objective": "직육면체의 구성 요소를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "보물 상자는 직육면체이다. 모서리마다 쇠테를 하나씩 두른다면 쇠테는 모두 몇 개일까?",
+   "explanation": "직육면체의 면은 6개, 모서리는 12개, 꼭짓점은 8개이다.",
+   "hint": "윗면 4개, 아랫면 4개, 그리고 기둥처럼 선 모서리를 세어 보자.",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "12개",
+    "6개",
+    "8개",
+    "10개"
+   ],
+   "answer": "12개"
+  },
+  {
+   "id": "mat-029",
+   "subject": "math",
+   "grade": 5,
+   "unit": "직육면체",
+   "objective": "전개도를 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "정육면체 전개도에서 서로 마주 보는 면은 접었을 때 어떤 관계일까?",
+   "explanation": "마주 보는 면은 만나지 않고 평행하다. 이웃한 면끼리는 수직으로 만난다.",
+   "hint": "주사위의 1과 6이 있는 면을 떠올려 보자.",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "서로 평행하다",
+    "서로 수직이다",
+    "한 꼭짓점에서 만난다",
+    "한 모서리를 공유한다"
+   ],
+   "answer": "서로 평행하다"
+  },
+  {
+   "id": "mat-030",
+   "subject": "math",
+   "grade": 5,
+   "unit": "평균과 가능성",
+   "objective": "평균을 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "나흘 동안 캔 광석은 18, 22, 25, 15개이다. 하루 평균 몇 개일까?",
+   "explanation": "(18+22+25+15)÷4 = 80÷4 = 20개이다.",
+   "hint": "모두 더한 뒤 날수로 나누자.",
+   "tags": [
+    "data"
+   ],
+   "gameplay": "insight",
+   "answer": 20
+  },
+  {
+   "id": "mat-031",
+   "subject": "math",
+   "grade": 5,
+   "unit": "평균과 가능성",
+   "objective": "평균으로 모르는 값을 구한다",
+   "difficulty": 3,
+   "type": "num",
+   "question": "다섯 궁수의 평균 점수는 8점이다. 네 사람이 7, 9, 8, 6점을 받았다면 나머지 한 사람은 몇 점일까?",
+   "explanation": "합계는 8×5 = 40점이다. 40 - (7+9+8+6) = 40 - 30 = 10점이다.",
+   "hint": "다섯 사람 점수의 합부터 구하자.",
+   "tags": [
+    "data"
+   ],
+   "gameplay": "insight",
+   "answer": 10
+  },
+  {
+   "id": "mat-032",
+   "subject": "math",
+   "grade": 5,
+   "unit": "평균과 가능성",
+   "objective": "일이 일어날 가능성을 말한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "주머니에 흰 돌 1개와 검은 돌 3개가 있다. 하나를 꺼낼 때 검은 돌일 가능성은?",
+   "explanation": "돌은 모두 4개이고 그중 3개가 검은 돌이다.",
+   "hint": "전체 돌이 몇 개인지부터 세어 보자.",
+   "tags": [
+    "data"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "3/4",
+    "1/3",
+    "1/4",
+    "1/2"
+   ],
+   "answer": "3/4"
+  },
+  {
+   "id": "mat-033",
+   "subject": "math",
+   "grade": 6,
+   "unit": "분수의 나눗셈",
+   "objective": "분수의 나눗셈을 한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "약초즙 3/4 L를 한 병에 1/8 L씩 담으면 모두 몇 병이 나올까?",
+   "explanation": "3/4 ÷ 1/8 = 6/8 ÷ 1/8 = 6병이다.",
+   "hint": "3/4을 분모가 8인 분수로 바꾸어 보자.",
+   "tags": [
+    "fraction"
+   ],
+   "gameplay": "insight",
+   "answer": 6
+  },
+  {
+   "id": "mat-034",
+   "subject": "math",
+   "grade": 6,
+   "unit": "분수의 나눗셈",
+   "objective": "분수의 나눗셈을 한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "2/3 ÷ 4/5를 계산하면?",
+   "explanation": "나누는 분수의 분자와 분모를 바꾸어 곱한다. 2/3 × 5/4 = 10/12 = 5/6이다.",
+   "hint": "÷ 4/5는 × 5/4와 같다.",
+   "tags": [
+    "fraction"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "5/6",
+    "8/15",
+    "6/5",
+    "2/5"
+   ],
+   "answer": "5/6"
+  },
+  {
+   "id": "mat-035",
+   "subject": "math",
+   "grade": 6,
+   "unit": "각기둥과 각뿔",
+   "objective": "각기둥의 성질을 안다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "신전의 기둥은 오각기둥이다. 기둥 하나의 꼭짓점은 모두 몇 개일까?",
+   "explanation": "각기둥의 꼭짓점 수는 밑면 변의 수 × 2이다. 5×2 = 10개이다.",
+   "hint": "윗면과 아랫면에 꼭짓점이 몇 개씩 있을까?",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "answer": 10
+  },
+  {
+   "id": "mat-036",
+   "subject": "math",
+   "grade": 6,
+   "unit": "각기둥과 각뿔",
+   "objective": "각뿔의 성질을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "왕묘는 밑면이 사각형인 각뿔이다. 면은 모두 몇 개일까?",
+   "explanation": "옆면(삼각형) 4개와 밑면 1개를 더해 5개이다.",
+   "hint": "밑면도 하나의 면이다.",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "5개",
+    "4개",
+    "6개",
+    "8개"
+   ],
+   "answer": "5개"
+  },
+  {
+   "id": "mat-037",
+   "subject": "math",
+   "grade": 6,
+   "unit": "소수의 나눗셈",
+   "objective": "소수의 나눗셈을 한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "실 9.6 m를 1.2 m씩 자르면 몇 도막이 될까?",
+   "explanation": "9.6 ÷ 1.2 = 96 ÷ 12 = 8도막이다.",
+   "hint": "두 수에 똑같이 10을 곱해도 몫은 같다.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 8
+  },
+  {
+   "id": "mat-038",
+   "subject": "math",
+   "grade": 6,
+   "unit": "소수의 나눗셈",
+   "objective": "나눗셈 상황에서 남는 양을 안다",
+   "difficulty": 3,
+   "type": "num",
+   "question": "밀가루 17.5 kg을 한 자루에 4 kg씩 담는다. 자루를 가득 채우고 남는 밀가루는 몇 kg일까?",
+   "explanation": "4 kg씩 4자루면 16 kg이다. 17.5 - 16 = 1.5 kg이 남는다.",
+   "hint": "가득 찬 자루가 몇 개인지 먼저 구하자.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 1.5
+  },
+  {
+   "id": "mat-039",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비와 비율",
+   "objective": "비율을 백분율로 나타낸다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "25명의 기사 가운데 9명이 다쳤다. 다친 기사는 전체의 몇 %일까?",
+   "explanation": "9/25 = 36/100이므로 36%이다.",
+   "hint": "분모를 100으로 만들어 보자.",
+   "tags": [
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "answer": 36
+  },
+  {
+   "id": "mat-040",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비와 비율",
+   "objective": "할인된 가격을 구한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "정가 240닢인 외투를 25% 깎아 판다. 얼마를 내면 될까?",
+   "explanation": "240의 25%는 60닢이다. 240 - 60 = 180닢을 낸다.",
+   "hint": "25%는 1/4과 같다.",
+   "tags": [
+    "trade",
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "answer": 180
+  },
+  {
+   "id": "mat-041",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비와 비율",
+   "objective": "비율을 비교한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "소금물 두 그릇이 있다. 가: 물 200 g에 소금 20 g을 녹인 것, 나: 물 300 g에 소금 24 g을 녹인 것. 물에 대한 소금의 비율이 더 높은 것은?",
+   "explanation": "가는 20/200 = 0.1, 나는 24/300 = 0.08이다. 가가 더 진하다.",
+   "hint": "물 100 g마다 소금이 얼마나 들었는지 구해 보자.",
+   "tags": [
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "가",
+    "나",
+    "둘이 같다",
+    "알 수 없다"
+   ],
+   "answer": "가"
+  },
+  {
+   "id": "mat-042",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비와 비율",
+   "objective": "두 양을 비로 나타낸다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "기사 3명과 말 5마리가 있다. 말 수에 대한 기사 수의 비는?",
+   "explanation": "“~에 대한”이 붙은 수가 기준량이며 뒤에 쓴다. 기준량은 말 5이다.",
+   "hint": "기준이 되는 양은 어느 쪽일까?",
+   "tags": [
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "3 : 5",
+    "5 : 3",
+    "3 : 8",
+    "5 : 8"
+   ],
+   "answer": "3 : 5"
+  },
+  {
+   "id": "mat-043",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비와 비율",
+   "objective": "속력을 비율로 이해한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "전령이 말을 타고 3시간 동안 54 km를 갔다. 한 시간에 평균 몇 km를 갔을까?",
+   "explanation": "54 ÷ 3 = 18 km이다.",
+   "hint": "거리를 시간으로 나누자.",
+   "tags": [
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "answer": 18
+  },
+  {
+   "id": "mat-044",
+   "subject": "math",
+   "grade": 6,
+   "unit": "여러 가지 그래프",
+   "objective": "원그래프를 해석한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "마을 사람 200명의 직업을 나타낸 원그래프에서 농부가 45%이다. 농부는 몇 명일까?",
+   "explanation": "200 × 0.45 = 90명이다.",
+   "hint": "10%가 몇 명인지 먼저 구해 보자.",
+   "tags": [
+    "data",
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "answer": 90
+  },
+  {
+   "id": "mat-045",
+   "subject": "math",
+   "grade": 6,
+   "unit": "여러 가지 그래프",
+   "objective": "알맞은 그래프를 고른다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "시간에 따라 기온이 어떻게 변했는지 보여 주기에 가장 알맞은 그래프는?",
+   "explanation": "꺾은선그래프는 시간에 따른 변화와 그 정도를 잘 보여 준다.",
+   "hint": "“변화”를 선의 기울기로 볼 수 있는 그래프를 찾자.",
+   "tags": [
+    "data"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "꺾은선그래프",
+    "원그래프",
+    "띠그래프",
+    "그림그래프"
+   ],
+   "answer": "꺾은선그래프"
+  },
+  {
+   "id": "mat-046",
+   "subject": "math",
+   "grade": 6,
+   "unit": "직육면체의 부피와 겉넓이",
+   "objective": "부피를 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "가로 8 cm, 세로 5 cm, 높이 4 cm인 쇳덩이의 부피는 몇 cm³일까?",
+   "explanation": "부피는 가로×세로×높이이므로 8×5×4 = 160 cm³이다.",
+   "hint": "세 길이를 모두 곱하자.",
+   "tags": [
+    "volume"
+   ],
+   "gameplay": "insight",
+   "answer": 160,
+   "diagram": "box:8,5,4"
+  },
+  {
+   "id": "mat-047",
+   "subject": "math",
+   "grade": 6,
+   "unit": "직육면체의 부피와 겉넓이",
+   "objective": "겉넓이를 구한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "한 모서리가 5 cm인 정육면체 상자에 빈틈없이 금박을 입히려면 금박은 몇 cm² 필요할까?",
+   "explanation": "한 면의 넓이는 25 cm²이고 면이 6개이므로 25×6 = 150 cm²이다.",
+   "hint": "정육면체의 면은 몇 개일까?",
+   "tags": [
+    "volume"
+   ],
+   "gameplay": "insight",
+   "answer": 150,
+   "diagram": "box:5,5,5"
+  },
+  {
+   "id": "mat-048",
+   "subject": "math",
+   "grade": 6,
+   "unit": "직육면체의 부피와 겉넓이",
+   "objective": "부피의 변화를 안다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "물탱크의 가로, 세로, 높이를 모두 2배로 늘리면 부피는 몇 배가 될까?",
+   "explanation": "2×2×2 = 8배가 된다.",
+   "hint": "한 모서리가 1인 정육면체로 실험해 보자.",
+   "tags": [
+    "volume"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "8배",
+    "2배",
+    "4배",
+    "6배"
+   ],
+   "answer": "8배"
+  },
+  {
+   "id": "mat-049",
+   "subject": "math",
+   "grade": 6,
+   "unit": "직육면체의 부피와 겉넓이",
+   "objective": "부피 단위를 바꾼다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "1 m³는 몇 cm³일까?",
+   "explanation": "1 m = 100 cm이므로 100×100×100 = 1000000 cm³이다.",
+   "hint": "한 모서리가 100 cm인 정육면체를 생각하자.",
+   "tags": [
+    "volume"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "1000000 cm³",
+    "100 cm³",
+    "1000 cm³",
+    "10000 cm³"
+   ],
+   "answer": "1000000 cm³"
+  },
+  {
+   "id": "mat-050",
+   "subject": "math",
+   "grade": 6,
+   "unit": "공간과 입체",
+   "objective": "쌓기나무의 개수를 센다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "위에서 본 자리마다 쌓은 돌의 수가 첫째 줄 3, 2, 1, 둘째 줄 2, 0, 1이다. 돌은 모두 몇 개일까?",
+   "explanation": "3+2+1+2+0+1 = 9개이다.",
+   "hint": "각 자리에 적힌 수를 모두 더하자.",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "answer": 9
+  },
+  {
+   "id": "mat-051",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비례식과 비례배분",
+   "objective": "비례식을 푼다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "지도에서 2 cm는 실제 5 km이다. 지도에서 8 cm 떨어진 마을은 실제로 몇 km 떨어져 있을까?",
+   "explanation": "2 : 5 = 8 : □에서 8은 2의 4배이므로 □ = 5×4 = 20 km이다.",
+   "hint": "8 cm는 2 cm의 몇 배일까?",
+   "tags": [
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "answer": 20
+  },
+  {
+   "id": "mat-052",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비례식과 비례배분",
+   "objective": "비례배분을 한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "금화 350닢을 이다와 리오가 4 : 3으로 나누기로 했다. 이다는 몇 닢을 받을까?",
+   "explanation": "전체를 7로 나누면 한 몫이 50닢이다. 이다의 몫은 50×4 = 200닢이다.",
+   "hint": "4+3으로 전체를 나누어 한 몫을 구하자.",
+   "tags": [
+    "ratio",
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 200
+  },
+  {
+   "id": "mat-053",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비례식과 비례배분",
+   "objective": "비의 성질을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "다음 중 6 : 9와 비율이 같은 비는?",
+   "explanation": "전항과 후항을 3으로 나누면 2 : 3이다. 비의 두 항을 0이 아닌 같은 수로 나누어도 비율은 같다.",
+   "hint": "두 수를 똑같은 수로 나누어 보자.",
+   "tags": [
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "2 : 3",
+    "3 : 2",
+    "12 : 15",
+    "1 : 3"
+   ],
+   "answer": "2 : 3"
+  },
+  {
+   "id": "mat-054",
+   "subject": "math",
+   "grade": 6,
+   "unit": "원의 넓이",
+   "objective": "원주를 구한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "지름이 20 m인 원형 연못 둘레를 한 바퀴 걸으면 몇 m일까? (원주율 3.14)",
+   "explanation": "원주 = 지름 × 원주율 = 20 × 3.14 = 62.8 m이다.",
+   "hint": "지름에 원주율을 곱하자.",
+   "tags": [
+    "area"
+   ],
+   "gameplay": "insight",
+   "answer": 62.8,
+   "diagram": "circle:10"
+  },
+  {
+   "id": "mat-055",
+   "subject": "math",
+   "grade": 6,
+   "unit": "원의 넓이",
+   "objective": "원의 넓이를 구한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "반지름이 10 cm인 원형 방패의 넓이는 몇 cm²일까? (원주율 3.14)",
+   "explanation": "반지름 × 반지름 × 원주율 = 10×10×3.14 = 314 cm²이다.",
+   "hint": "반지름을 두 번 곱한 뒤 원주율을 곱하자.",
+   "tags": [
+    "area"
+   ],
+   "gameplay": "insight",
+   "answer": 314,
+   "diagram": "circle:10"
+  },
+  {
+   "id": "mat-056",
+   "subject": "math",
+   "grade": 6,
+   "unit": "원의 넓이",
+   "objective": "지름과 원주의 관계를 안다",
+   "difficulty": 2,
+   "type": "tf",
+   "question": "“원의 지름이 2배가 되면 원주도 2배가 된다.” 수레바퀴 장인의 말은 옳을까?",
+   "explanation": "원주 = 지름 × 원주율이고 원주율은 일정하므로 지름이 2배이면 원주도 2배이다.",
+   "hint": "지름이 1인 원과 2인 원의 원주를 비교해 보자.",
+   "tags": [
+    "area"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "O",
+    "X"
+   ],
+   "answer": "O"
+  },
+  {
+   "id": "mat-057",
+   "subject": "math",
+   "grade": 6,
+   "unit": "원기둥, 원뿔, 구",
+   "objective": "원기둥의 전개도를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "원기둥 모양 통에 붙은 옆면 종이를 곧게 펼치면 어떤 모양이 될까?",
+   "explanation": "옆면을 펼치면 가로가 밑면의 둘레, 세로가 높이인 직사각형이 된다.",
+   "hint": "통조림 겉에 붙은 종이를 떼어 낸다고 상상하자.",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "직사각형",
+    "원",
+    "삼각형",
+    "사다리꼴"
+   ],
+   "answer": "직사각형"
+  },
+  {
+   "id": "mat-058",
+   "subject": "math",
+   "grade": 6,
+   "unit": "원기둥, 원뿔, 구",
+   "objective": "입체도형을 구별한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "어느 방향에서 보아도 원으로 보이는 입체도형은?",
+   "explanation": "구는 어느 쪽에서 보아도 원이다. 원기둥은 옆에서 보면 직사각형, 원뿔은 삼각형이다.",
+   "hint": "옆에서 본 모양을 떠올려 보자.",
+   "tags": [
+    "geometry"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "구",
+    "원기둥",
+    "원뿔",
+    "각뿔"
+   ],
+   "answer": "구"
+  },
+  {
+   "id": "mat-059",
+   "subject": "math",
+   "grade": 6,
+   "unit": "비와 비율",
+   "objective": "이익을 계산한다",
+   "difficulty": 3,
+   "type": "num",
+   "question": "향신료를 한 자루 80닢에 사서 15% 이익을 붙여 팔려고 한다. 얼마에 팔아야 할까?",
+   "explanation": "80의 15%는 12닢이다. 80 + 12 = 92닢에 판다.",
+   "hint": "10%와 5%를 따로 구해 더해 보자.",
+   "tags": [
+    "trade",
+    "ratio"
+   ],
+   "gameplay": "insight",
+   "answer": 92
+  },
+  {
+   "id": "mat-060",
+   "subject": "math",
+   "grade": 5,
+   "unit": "평균과 가능성",
+   "objective": "평균을 비교한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "가 조합은 4명이 사과 52개, 나 조합은 5명이 사과 60개를 땄다. 한 사람이 평균적으로 더 많이 딴 조합은?",
+   "explanation": "가는 52÷4 = 13개, 나는 60÷5 = 12개이다. 전체 개수가 많다고 평균이 큰 것은 아니다.",
+   "hint": "한 사람당 몇 개인지 각각 구해 보자.",
+   "tags": [
+    "data"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "가 조합",
+    "나 조합",
+    "둘이 같다",
+    "알 수 없다"
+   ],
+   "answer": "가 조합"
+  },
+  {
+   "id": "kor-001",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "비유하는 표현",
+   "objective": "비유의 뜻을 파악한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“그 소식에 마을은 얼어붙은 호수가 되었다.” 이 문장에서 마을의 모습은?",
+   "explanation": "마을을 얼어붙은 호수에 빗대어, 움직임과 말이 멈춘 분위기를 나타냈다.",
+   "hint": "정말로 호수가 된 것은 아니다. 얼어붙은 호수의 특징을 떠올려 보자.",
+   "tags": [
+    "figurative"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "모두 놀라 말없이 멈춰 있었다",
+    "날씨가 몹시 추워졌다",
+    "마을에 홍수가 났다",
+    "사람들이 썰매를 탔다"
+   ],
+   "answer": "모두 놀라 말없이 멈춰 있었다"
+  },
+  {
+   "id": "kor-002",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "비유하는 표현",
+   "objective": "직유법을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "다음 중 ‘~처럼, ~같이’를 써서 직접 빗댄 표현은?",
+   "explanation": "“별처럼”은 눈을 별에 직접 빗댄 직유이다. “내 마음은 호수”는 은유이다.",
+   "hint": "‘처럼, 같이, 듯이’가 들어간 표현을 찾자.",
+   "tags": [
+    "figurative"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "별처럼 빛나는 눈",
+    "내 마음은 호수",
+    "시간이 달아난다",
+    "눈이 내린다"
+   ],
+   "answer": "별처럼 빛나는 눈"
+  },
+  {
+   "id": "kor-003",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "비유하는 표현",
+   "objective": "은유법을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“기억은 꺼지지 않는 등불이다.” 기억을 등불에 빗댄 까닭으로 알맞은 것은?",
+   "explanation": "은유는 두 대상의 비슷한 점을 바탕으로 한다. 기억도 어려울 때 길을 밝혀 준다는 뜻이다.",
+   "hint": "“꺼지지 않는”이라는 말에 주목하자.",
+   "tags": [
+    "figurative"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "어두울 때 길을 밝혀 주기 때문에",
+    "기름이 들기 때문에",
+    "쉽게 깨지기 때문에",
+    "손에 들 수 있기 때문에"
+   ],
+   "answer": "어두울 때 길을 밝혀 주기 때문에"
+  },
+  {
+   "id": "kor-004",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "글의 짜임",
+   "objective": "원인과 결과를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“상류의 둑이 무너졌다. 그래서 물레방아가 멈추었다.” 결과에 해당하는 것은?",
+   "explanation": "“그래서” 앞은 원인, 뒤는 결과이다.",
+   "hint": "“그래서” 다음에 오는 내용을 찾자.",
+   "tags": [
+    "cause"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "물레방아가 멈춘 것",
+    "둑이 무너진 것",
+    "상류에 비가 온 것",
+    "물레방아를 만든 것"
+   ],
+   "answer": "물레방아가 멈춘 것"
+  },
+  {
+   "id": "kor-005",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "글의 짜임",
+   "objective": "이어 주는 말을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“나는 겁이 났다. (   ) 다리를 건넜다.” 괄호에 알맞은 이어 주는 말은?",
+   "explanation": "앞뒤 내용이 서로 반대되므로 “하지만”이 알맞다.",
+   "hint": "겁이 났는데도 건넜다. 앞뒤 내용이 같은 방향일까?",
+   "tags": [
+    "cause"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "하지만",
+    "그래서",
+    "왜냐하면",
+    "예를 들어"
+   ],
+   "answer": "하지만"
+  },
+  {
+   "id": "kor-006",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "글의 짜임",
+   "objective": "글의 구조를 파악한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“겨울밀은 가을에 심고, 봄밀은 봄에 심는다. 겨울밀은 추위를 견디지만 봄밀은 그렇지 못하다.” 이 글의 짜임은?",
+   "explanation": "두 대상의 다른 점을 견주어 설명하고 있다.",
+   "hint": "두 가지 밀을 나란히 놓고 무엇을 하고 있을까?",
+   "tags": [
+    "reading"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "비교와 대조",
+    "문제와 해결",
+    "시간의 순서",
+    "원인과 결과"
+   ],
+   "answer": "비교와 대조"
+  },
+  {
+   "id": "kor-007",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "요약하기",
+   "objective": "중심 문장을 찾는다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“이끼는 숲에 이롭다. 빗물을 머금어 두고, 작은 벌레의 집이 되며, 흙이 쓸려 가는 것을 막는다.” 중심 문장은?",
+   "explanation": "나머지 문장들은 이끼가 왜 이로운지 뒷받침하는 내용이다.",
+   "hint": "다른 문장을 모두 감싸는 문장은 무엇일까?",
+   "tags": [
+    "reading"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "이끼는 숲에 이롭다",
+    "빗물을 머금어 둔다",
+    "작은 벌레의 집이 된다",
+    "흙이 쓸려 가는 것을 막는다"
+   ],
+   "answer": "이끼는 숲에 이롭다"
+  },
+  {
+   "id": "kor-008",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "요약하기",
+   "objective": "글을 요약한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“대장장이는 새벽에 불을 피웠다. 쇠를 달구고, 두드리고, 식혔다. 해가 질 무렵 칼 한 자루가 완성되었다.” 가장 알맞은 요약은?",
+   "explanation": "요약은 글에 나온 중요한 내용을 짧게 간추린 것이다. 글에 없는 내용을 넣지 않는다.",
+   "hint": "처음부터 끝까지 무슨 일이 일어났는지 한 문장으로 말해 보자.",
+   "tags": [
+    "reading"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "대장장이가 하루 종일 일해 칼을 만들었다",
+    "대장장이는 새벽을 좋아한다",
+    "칼은 매우 비싸다",
+    "쇠는 물에 식혀야 한다"
+   ],
+   "answer": "대장장이가 하루 종일 일해 칼을 만들었다"
+  },
+  {
+   "id": "kor-009",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "추론하며 읽기",
+   "objective": "드러나지 않은 뜻을 짐작한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "여관 주인이 비어 있는 창가 자리를 닦으며 말했다. “저 자리는 오늘도 비워 둘 거예요.” 짐작할 수 있는 것은?",
+   "explanation": "날마다 닦고 비워 둔다는 행동에서 기다리는 마음을 읽을 수 있다.",
+   "hint": "쓰지 않을 자리를 왜 정성껏 닦을까?",
+   "tags": [
+    "infer"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "주인은 누군가를 기다리고 있다",
+    "창가 자리가 부서졌다",
+    "손님이 너무 많다",
+    "주인은 청소를 싫어한다"
+   ],
+   "answer": "주인은 누군가를 기다리고 있다"
+  },
+  {
+   "id": "kor-010",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "추론하며 읽기",
+   "objective": "인물의 마음을 짐작한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“괜찮아. 정말 괜찮다니까.” 리오는 세 번째로 같은 말을 하며 류트 줄만 만지작거렸다. 리오의 마음은?",
+   "explanation": "말과 행동이 어긋난다. 같은 말을 되풀이하고 눈을 피하는 행동에서 속마음이 드러난다.",
+   "hint": "말보다 행동을 살펴보자.",
+   "tags": [
+    "infer"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "사실은 괜찮지 않다",
+    "아주 즐겁다",
+    "류트를 팔고 싶다",
+    "졸음이 온다"
+   ],
+   "answer": "사실은 괜찮지 않다"
+  },
+  {
+   "id": "kor-011",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "추론하며 읽기",
+   "objective": "단서를 근거로 추론한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "“빈집인데 화로의 재가 따뜻했고, 의자 하나가 넘어져 있었다.” 가장 그럴듯한 추론은?",
+   "explanation": "재가 따뜻하니 얼마 전까지 불을 피웠고, 넘어진 의자는 서둘렀다는 단서이다.",
+   "hint": "두 단서를 함께 설명할 수 있는 것을 고르자.",
+   "tags": [
+    "infer",
+    "evidence"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "누군가 조금 전에 급히 떠났다",
+    "오래전부터 아무도 살지 않았다",
+    "집주인이 의자를 만들었다",
+    "화로가 고장 났다"
+   ],
+   "answer": "누군가 조금 전에 급히 떠났다"
+  },
+  {
+   "id": "kor-012",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "토론과 주장",
+   "objective": "주장과 근거를 구별한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“물길을 새로 내야 합니다. 지난여름에만 밭 열 곳이 말랐기 때문입니다.” 근거는 무엇일까?",
+   "explanation": "주장은 “물길을 새로 내야 한다”이고, 그 까닭이 근거이다.",
+   "hint": "“~ 때문”이라는 말이 붙은 부분을 찾자.",
+   "tags": [
+    "evidence"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "밭 열 곳이 말랐다는 사실",
+    "물길을 새로 내야 한다는 말",
+    "여름이 덥다는 말",
+    "밭이 넓다는 말"
+   ],
+   "answer": "밭 열 곳이 말랐다는 사실"
+  },
+  {
+   "id": "kor-013",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "토론과 주장",
+   "objective": "근거의 타당성을 판단한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“늑대를 보호해야 한다”는 주장의 근거로 가장 알맞은 것은?",
+   "explanation": "믿을 만한 조사 자료는 주장을 튼튼하게 뒷받침한다. 개인의 느낌은 근거로 약하다.",
+   "hint": "확인할 수 있는 사실은 어느 것일까?",
+   "tags": [
+    "evidence"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "늑대가 사라진 뒤 사슴이 늘어 어린나무가 줄었다는 조사 기록",
+    "내 친구가 늑대를 좋아한다",
+    "늑대는 멋있게 생겼다",
+    "모두 그렇게 말한다"
+   ],
+   "answer": "늑대가 사라진 뒤 사슴이 늘어 어린나무가 줄었다는 조사 기록"
+  },
+  {
+   "id": "kor-014",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "토론과 주장",
+   "objective": "사실과 의견을 구별한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "다음 중 의견은?",
+   "explanation": "“가장 아름답다”는 사람마다 다르게 생각할 수 있는 의견이다.",
+   "hint": "재거나 확인할 수 없는 문장을 찾자.",
+   "tags": [
+    "evidence"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "이 다리는 왕국에서 가장 아름답다",
+    "이 다리는 돌로 만들었다",
+    "이 다리의 길이는 40 m이다",
+    "이 다리는 60년 전에 놓였다"
+   ],
+   "answer": "이 다리는 왕국에서 가장 아름답다"
+  },
+  {
+   "id": "kor-015",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "토론과 주장",
+   "objective": "잘못된 추론을 찾는다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "“내가 만난 광부 두 명이 노래를 잘했다. 그러니 광부는 모두 노래를 잘한다.” 이 말의 문제는?",
+   "explanation": "두 사람만 보고 모든 광부가 그렇다고 했다. 성급하게 일반화한 것이다.",
+   "hint": "두 사람이 광부 전체를 대표할 수 있을까?",
+   "tags": [
+    "evidence",
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "몇 가지 예만 보고 전체를 판단했다",
+    "원인과 결과가 뒤바뀌었다",
+    "낱말의 뜻을 잘못 썼다",
+    "근거가 전혀 없다"
+   ],
+   "answer": "몇 가지 예만 보고 전체를 판단했다"
+  },
+  {
+   "id": "kor-016",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "낱말의 뜻",
+   "objective": "문맥으로 뜻을 짐작한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“노인은 해진 외투를 기워 입었다.” ‘해진’의 뜻은?",
+   "explanation": "기워 입었다는 말에서 옷이 닳아 구멍이 났음을 알 수 있다.",
+   "hint": "왜 옷을 기웠을까?",
+   "tags": [
+    "vocab"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "닳아서 떨어진",
+    "새로 산",
+    "해가 저문",
+    "빨갛게 물든"
+   ],
+   "answer": "닳아서 떨어진"
+  },
+  {
+   "id": "kor-017",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "낱말의 뜻",
+   "objective": "다의어를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“다리를 놓다”의 ‘다리’와 같은 뜻으로 쓰인 것은?",
+   "explanation": "물 위를 건너도록 만든 시설을 뜻한다. 몸의 다리와는 소리만 같은 다른 낱말이다.",
+   "hint": "건널 수 있는 것을 찾자.",
+   "tags": [
+    "vocab"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "강 위의 다리를 건넜다",
+    "다리가 아파 쉬었다",
+    "책상 다리가 부러졌다",
+    "다리를 뻗고 앉았다"
+   ],
+   "answer": "강 위의 다리를 건넜다"
+  },
+  {
+   "id": "kor-018",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "낱말의 뜻",
+   "objective": "관용 표현을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“이 일에서 손을 떼겠소.” 손을 뗀다는 말의 뜻은?",
+   "explanation": "관용 표현은 낱말 그대로의 뜻이 아니라 굳어진 다른 뜻으로 쓰인다.",
+   "hint": "손을 놓으면 그 일은 어떻게 될까?",
+   "tags": [
+    "vocab",
+    "figurative"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "하던 일을 그만두다",
+    "손을 씻다",
+    "손을 다치다",
+    "박수를 치다"
+   ],
+   "answer": "하던 일을 그만두다"
+  },
+  {
+   "id": "kor-019",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "낱말의 뜻",
+   "objective": "속담의 뜻을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“백지장도 맞들면 낫다”를 써서 말하기에 알맞은 상황은?",
+   "explanation": "아주 가벼운 종이도 함께 들면 더 수월하다는 뜻으로, 협력의 가치를 말한다.",
+   "hint": "종이 한 장을 둘이 든다는 것을 생각해 보자.",
+   "tags": [
+    "vocab"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "쉬운 일이라도 함께하면 더 쉽다",
+    "종이는 비싸다",
+    "혼자가 편하다",
+    "서두르면 망친다"
+   ],
+   "answer": "쉬운 일이라도 함께하면 더 쉽다"
+  },
+  {
+   "id": "kor-020",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "낱말의 뜻",
+   "objective": "속담의 뜻을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "몰래 한 약속이 다음 날 온 마을에 퍼졌다. 어울리는 속담은?",
+   "explanation": "아무도 듣지 않는 것 같아도 말은 퍼지기 쉬우니 조심하라는 뜻이다.",
+   "hint": "‘말’과 관련된 속담을 찾자.",
+   "tags": [
+    "vocab"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "낮말은 새가 듣고 밤말은 쥐가 듣는다",
+    "티끌 모아 태산",
+    "가는 날이 장날",
+    "우물 안 개구리"
+   ],
+   "answer": "낮말은 새가 듣고 밤말은 쥐가 듣는다"
+  },
+  {
+   "id": "kor-021",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "문장 성분과 호응",
+   "objective": "문장의 호응을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "다음 중 자연스러운 문장은?",
+   "explanation": "“결코”는 “~지 않다”처럼 부정하는 말과 어울린다.",
+   "hint": "“결코” 뒤에는 어떤 말이 와야 할까?",
+   "tags": [
+    "grammar"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "나는 결코 약속을 잊지 않겠다",
+    "나는 결코 약속을 지키겠다",
+    "어제 비가 올 것이다",
+    "내일 우리는 산에 갔다"
+   ],
+   "answer": "나는 결코 약속을 잊지 않겠다"
+  },
+  {
+   "id": "kor-022",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "문장 성분과 호응",
+   "objective": "높임 표현을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "할머니께 드리는 말로 알맞은 것은?",
+   "explanation": "웃어른께는 “진지”, “드세요”처럼 높임 표현을 쓴다.",
+   "hint": "“밥”과 “먹다”의 높임말을 떠올려 보자.",
+   "tags": [
+    "grammar"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "할머니, 진지 드세요",
+    "할머니, 밥 먹어",
+    "할머니가 밥 먹는다",
+    "할머니에게 밥을 줬다"
+   ],
+   "answer": "할머니, 진지 드세요"
+  },
+  {
+   "id": "kor-023",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "문장 성분과 호응",
+   "objective": "주어를 찾는다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“붉은 깃발이 성벽 위에서 펄럭인다.”의 주어는?",
+   "explanation": "‘무엇이’에 해당하는 말이 주어이다.",
+   "hint": "무엇이 펄럭일까?",
+   "tags": [
+    "grammar"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "깃발이",
+    "붉은",
+    "성벽 위에서",
+    "펄럭인다"
+   ],
+   "answer": "깃발이"
+  },
+  {
+   "id": "kor-024",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "이야기의 구성",
+   "objective": "갈등을 파악한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "기사는 왕의 명령을 따르려 하지만, 명령대로 하면 마을 사람들이 다친다. 이 갈등은 어떤 갈등에 가장 가까울까?",
+   "explanation": "두 가지 마음이 한 사람 안에서 부딪치고 있다.",
+   "hint": "부딪치는 두 생각은 누구의 것일까?",
+   "tags": [
+    "story"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "기사의 마음속 갈등",
+    "날씨와의 갈등",
+    "동물과의 갈등",
+    "갈등이 아니다"
+   ],
+   "answer": "기사의 마음속 갈등"
+  },
+  {
+   "id": "kor-025",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "이야기의 구성",
+   "objective": "이야기의 흐름을 안다",
+   "difficulty": 1,
+   "type": "order",
+   "question": "이야기의 흐름을 순서대로 놓아 보자.",
+   "explanation": "이야기는 보통 발단, 전개, 절정, 결말의 순서로 이어진다.",
+   "hint": "가장 긴장되는 순간 다음에는 무엇이 올까?",
+   "tags": [
+    "story"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "인물과 배경이 소개된다",
+    "사건이 일어나 갈등이 시작된다",
+    "갈등이 가장 커진다",
+    "갈등이 풀리고 마무리된다"
+   ],
+   "answer": [
+    "인물과 배경이 소개된다",
+    "사건이 일어나 갈등이 시작된다",
+    "갈등이 가장 커진다",
+    "갈등이 풀리고 마무리된다"
+   ]
+  },
+  {
+   "id": "kor-026",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "이야기의 구성",
+   "objective": "시점을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“나는 떨리는 손으로 문을 열었다.” 이 이야기를 들려주는 사람은?",
+   "explanation": "‘나’가 직접 겪은 일을 말하고 있으므로 이야기 속 인물이 서술자이다.",
+   "hint": "누가 문을 열었다고 말하고 있을까?",
+   "tags": [
+    "story"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "이야기 속의 ‘나’",
+    "이야기 밖의 누군가",
+    "문을 만든 사람",
+    "읽는 사람"
+   ],
+   "answer": "이야기 속의 ‘나’"
+  },
+  {
+   "id": "kor-027",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "매체와 정보",
+   "objective": "정보의 신뢰성을 따진다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "벽에 붙은 소문을 믿어도 될지 판단하려면 가장 먼저 무엇을 확인해야 할까?",
+   "explanation": "글쓴이와 날짜, 근거를 확인하면 정보를 얼마나 믿을 수 있는지 판단할 수 있다.",
+   "hint": "많이 퍼진 소문이라고 다 사실일까?",
+   "tags": [
+    "evidence"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "누가, 언제, 무엇을 근거로 썼는지",
+    "글씨가 예쁜지",
+    "종이가 큰지",
+    "얼마나 많은 사람이 읽었는지"
+   ],
+   "answer": "누가, 언제, 무엇을 근거로 썼는지"
+  },
+  {
+   "id": "kor-028",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "매체와 정보",
+   "objective": "기록을 비교한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "한 기록은 “기사단이 명령을 어겼다”고, 다른 기록은 “명령이 늦게 도착했다”고 전한다. 가장 바람직한 태도는?",
+   "explanation": "서로 다른 기록은 쓴 사람의 처지와 때를 견주며 읽어야 사실에 가까워질 수 있다.",
+   "hint": "두 사람이 같은 일을 다르게 적은 까닭이 있을 것이다.",
+   "tags": [
+    "evidence"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "두 기록이 쓰인 때와 쓴 사람을 견주어 본다",
+    "먼저 본 기록만 믿는다",
+    "긴 기록을 믿는다",
+    "둘 다 버린다"
+   ],
+   "answer": "두 기록이 쓰인 때와 쓴 사람을 견주어 본다"
+  },
+  {
+   "id": "kor-029",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "기행문과 기록",
+   "objective": "기록문의 요소를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "여행 기록에서 “다리 위에서 본 노을은 붉은 비단 같았다. 가슴이 뭉클했다.” 가운데 감상에 해당하는 것은?",
+   "explanation": "느낀 점을 쓴 부분이 감상이다.",
+   "hint": "본 것과 느낀 것을 나누어 보자.",
+   "tags": [
+    "reading"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "가슴이 뭉클했다",
+    "다리 위에서",
+    "노을",
+    "여행"
+   ],
+   "answer": "가슴이 뭉클했다"
+  },
+  {
+   "id": "kor-030",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "토의하기",
+   "objective": "토의 절차를 안다",
+   "difficulty": 2,
+   "type": "order",
+   "question": "마을 회의를 하는 순서대로 놓아 보자.",
+   "explanation": "토의는 주제 정하기, 의견 나누기, 의견 견주기, 결정하기로 이루어진다.",
+   "hint": "의견을 따져 보려면 먼저 의견이 있어야 한다.",
+   "tags": [
+    "discuss"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "무엇을 이야기할지 주제를 정한다",
+    "저마다 의견을 낸다",
+    "의견의 좋은 점과 문제점을 따진다",
+    "가장 알맞은 방법을 정한다"
+   ],
+   "answer": [
+    "무엇을 이야기할지 주제를 정한다",
+    "저마다 의견을 낸다",
+    "의견의 좋은 점과 문제점을 따진다",
+    "가장 알맞은 방법을 정한다"
+   ]
+  },
+  {
+   "id": "kor-031",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "연설과 설득",
+   "objective": "설득하는 방법을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "겁먹은 광부들에게 탈출로를 알릴 때 가장 효과적인 말하기는?",
+   "explanation": "급한 상황에서는 필요한 정보를 짧고 분명하게, 듣는 사람의 처지에 맞게 말해야 한다.",
+   "hint": "듣는 사람에게 지금 꼭 필요한 것은 무엇일까?",
+   "tags": [
+    "discuss"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "길을 차례대로 짧고 분명하게 말한다",
+    "자신의 용감함을 자랑한다",
+    "어려운 낱말을 많이 쓴다",
+    "작은 소리로 길게 말한다"
+   ],
+   "answer": "길을 차례대로 짧고 분명하게 말한다"
+  },
+  {
+   "id": "kor-032",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "글쓰기",
+   "objective": "고쳐쓰기를 한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“그는 문을 열고 들어왔고 앉았고 빵을 먹었고 울었다.” 이 문장을 고칠 때 가장 알맞은 방법은?",
+   "explanation": "한 문장에 너무 많은 내용을 이어 쓰면 읽기 어렵다. 나누면 뜻이 또렷해진다.",
+   "hint": "한숨에 읽어 보자. 어디서 쉬고 싶을까?",
+   "tags": [
+    "grammar"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "긴 문장을 나누어 쓴다",
+    "느낌표를 많이 붙인다",
+    "같은 말을 더 넣는다",
+    "제목을 바꾼다"
+   ],
+   "answer": "긴 문장을 나누어 쓴다"
+  },
+  {
+   "id": "kor-033",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "시 읽기",
+   "objective": "시의 분위기를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“빈 의자 하나 / 해가 다 지도록 / 아무도 앉지 않네” 이 시의 분위기는?",
+   "explanation": "빈 의자, 지는 해, 아무도 앉지 않는 모습이 쓸쓸함을 자아낸다.",
+   "hint": "시에 나온 장면을 머릿속에 그려 보자.",
+   "tags": [
+    "poem"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "쓸쓸하다",
+    "신난다",
+    "우스꽝스럽다",
+    "긴장된다"
+   ],
+   "answer": "쓸쓸하다"
+  },
+  {
+   "id": "kor-034",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "시 읽기",
+   "objective": "상징을 이해한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "한 이야기에서 주인공이 떠날 때마다 끊어진 연줄이 나온다. 끊어진 연줄이 나타내는 것은?",
+   "explanation": "떠나는 장면마다 되풀이되는 사물은 헤어짐 같은 뜻을 상징할 수 있다.",
+   "hint": "언제 이 물건이 나오는지 살펴보자.",
+   "tags": [
+    "poem",
+    "figurative"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "이어져 있던 관계가 끊어짐",
+    "연날리기 대회",
+    "바람이 세게 붊",
+    "새 연을 사고 싶음"
+   ],
+   "answer": "이어져 있던 관계가 끊어짐"
+  },
+  {
+   "id": "kor-035",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "추론하며 읽기",
+   "objective": "낱말 사이의 관계를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“새 : 둥지”의 관계와 같은 것은?",
+   "explanation": "새가 사는 곳이 둥지이듯, 꿀벌이 사는 곳은 벌집이다.",
+   "hint": "둥지는 새에게 무엇일까?",
+   "tags": [
+    "vocab",
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "꿀벌 : 벌집",
+    "칼 : 대장장이",
+    "비 : 우산",
+    "책 : 글자"
+   ],
+   "answer": "꿀벌 : 벌집"
+  },
+  {
+   "id": "kor-036",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "요약하기",
+   "objective": "제목을 붙인다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "물이 새는 배를 함께 고친 두 원수가 친구가 되는 이야기에 가장 어울리는 제목은?",
+   "explanation": "두 인물이 함께 겪은 일과 관계의 변화를 담은 제목이 알맞다.",
+   "hint": "이야기에서 가장 크게 바뀐 것은 무엇일까?",
+   "tags": [
+    "reading"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "한배를 탄 두 사람",
+    "물고기 잡는 법",
+    "배의 역사",
+    "외로운 섬"
+   ],
+   "answer": "한배를 탄 두 사람"
+  },
+  {
+   "id": "kor-037",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "낱말의 뜻",
+   "objective": "반의어를 안다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "뜻이 서로 반대되는 낱말끼리 이어 보자.",
+   "explanation": "반대되는 낱말은 한 가지 기준에서 서로 맞선다.",
+   "hint": "“잊다”의 반대는 무엇일까?",
+   "tags": [
+    "vocab"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "모으다",
+     "흩다"
+    ],
+    [
+     "얕다",
+     "깊다"
+    ],
+    [
+     "잊다",
+     "기억하다"
+    ],
+    [
+     "느리다",
+     "빠르다"
+    ]
+   ],
+   "answer": [
+    [
+     "모으다",
+     "흩다"
+    ],
+    [
+     "얕다",
+     "깊다"
+    ],
+    [
+     "잊다",
+     "기억하다"
+    ],
+    [
+     "느리다",
+     "빠르다"
+    ]
+   ]
+  },
+  {
+   "id": "kor-038",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "낱말의 뜻",
+   "objective": "비슷한말을 안다",
+   "difficulty": 2,
+   "type": "match",
+   "question": "뜻이 비슷한 낱말끼리 이어 보자.",
+   "explanation": "비슷한말은 바꾸어 써도 문장의 뜻이 크게 달라지지 않는다.",
+   "hint": "“염려”가 들어간 문장을 만들어 보자.",
+   "tags": [
+    "vocab"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "기록하다",
+     "적다"
+    ],
+    [
+     "고요하다",
+     "조용하다"
+    ],
+    [
+     "염려하다",
+     "걱정하다"
+    ],
+    [
+     "마련하다",
+     "준비하다"
+    ]
+   ],
+   "answer": [
+    [
+     "기록하다",
+     "적다"
+    ],
+    [
+     "고요하다",
+     "조용하다"
+    ],
+    [
+     "염려하다",
+     "걱정하다"
+    ],
+    [
+     "마련하다",
+     "준비하다"
+    ]
+   ]
+  },
+  {
+   "id": "kor-039",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "추론하며 읽기",
+   "objective": "안내문을 정확히 읽는다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "안내문: “도서관은 매주 월요일에 쉽니다. 월요일이 축제일이면 문을 열고, 그 다음 날 쉽니다.” 이번 월요일이 축제일이라면 쉬는 날은?",
+   "explanation": "축제일인 월요일에는 열고, 다음 날인 화요일에 쉰다.",
+   "hint": "두 번째 문장을 다시 읽어 보자.",
+   "tags": [
+    "reading"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "화요일",
+    "월요일",
+    "일요일",
+    "쉬지 않는다"
+   ],
+   "answer": "화요일"
+  },
+  {
+   "id": "kor-040",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "토론과 주장",
+   "objective": "반론을 이해한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "“슬픈 기억은 모두 지우는 편이 낫다”는 주장에 대한 반론으로 가장 알맞은 것은?",
+   "explanation": "반론은 상대 주장의 문제점을 까닭을 들어 밝히는 것이다.",
+   "hint": "주장대로 했을 때 생길 문제를 말한 것을 찾자.",
+   "tags": [
+    "evidence",
+    "discuss"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "슬픈 기억에서 배운 것도 함께 사라진다",
+    "지우개는 비싸다",
+    "나는 그 말이 싫다",
+    "기쁜 기억도 있다"
+   ],
+   "answer": "슬픈 기억에서 배운 것도 함께 사라진다"
+  },
+  {
+   "id": "kor-041",
+   "subject": "korean",
+   "grade": 5,
+   "unit": "기행문과 기록",
+   "objective": "순서를 파악한다",
+   "difficulty": 2,
+   "type": "order",
+   "question": "편지에 적힌 하루를 시간 순서대로 놓아 보자.",
+   "explanation": "닭이 울기 전, 한낮, 해 질 녘, 별이 뜬 뒤의 순서이다.",
+   "hint": "때를 나타내는 말에 밑줄을 그어 보자.",
+   "tags": [
+    "reading"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "닭이 울기 전에 길을 나섰다",
+    "한낮에 강가에서 도시락을 먹었다",
+    "해 질 녘에 성문에 닿았다",
+    "별이 뜬 뒤 편지를 썼다"
+   ],
+   "answer": [
+    "닭이 울기 전에 길을 나섰다",
+    "한낮에 강가에서 도시락을 먹었다",
+    "해 질 녘에 성문에 닿았다",
+    "별이 뜬 뒤 편지를 썼다"
+   ]
+  },
+  {
+   "id": "kor-042",
+   "subject": "korean",
+   "grade": 6,
+   "unit": "비유하는 표현",
+   "objective": "의인법을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "사람이 아닌 것을 사람처럼 나타낸 표현은?",
+   "explanation": "바람이 사람처럼 문을 두드리고 이름을 부른다고 했다. 이를 의인법이라고 한다.",
+   "hint": "사람만 할 수 있는 행동을 찾자.",
+   "tags": [
+    "figurative"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "바람이 문을 두드리며 이름을 불렀다",
+    "바람이 북쪽에서 불었다",
+    "바람이 매우 세다",
+    "바람 때문에 문이 닫혔다"
+   ],
+   "answer": "바람이 문을 두드리며 이름을 불렀다"
+  },
+  {
+   "id": "sci-001",
+   "subject": "science",
+   "grade": 5,
+   "unit": "온도와 열",
+   "objective": "열의 이동을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "뜨거운 쇠와 차가운 쇠를 맞대어 놓으면 열은 어떻게 이동할까?",
+   "explanation": "열은 온도가 높은 물체에서 낮은 물체로 이동하고, 두 온도가 같아질 때까지 계속된다.",
+   "hint": "시간이 지나면 차가운 쇠는 어떻게 될까?",
+   "tags": [
+    "heat"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "뜨거운 쇠에서 차가운 쇠로",
+    "차가운 쇠에서 뜨거운 쇠로",
+    "이동하지 않는다",
+    "아래에서 위로만"
+   ],
+   "answer": "뜨거운 쇠에서 차가운 쇠로"
+  },
+  {
+   "id": "sci-002",
+   "subject": "science",
+   "grade": 5,
+   "unit": "온도와 열",
+   "objective": "대류를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "난로를 방 아래쪽에 두면 방 전체가 따뜻해지는 까닭은?",
+   "explanation": "따뜻한 공기는 위로, 차가운 공기는 아래로 움직이며 순환한다. 이를 대류라고 한다.",
+   "hint": "데워진 공기는 어느 쪽으로 움직일까?",
+   "tags": [
+    "heat"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "데워진 공기가 위로 올라가며 돌기 때문에",
+    "찬 공기가 위로 올라가기 때문에",
+    "공기는 움직이지 않기 때문에",
+    "벽이 열을 만들기 때문에"
+   ],
+   "answer": "데워진 공기가 위로 올라가며 돌기 때문에"
+  },
+  {
+   "id": "sci-003",
+   "subject": "science",
+   "grade": 5,
+   "unit": "온도와 열",
+   "objective": "전도가 잘 되는 물질을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "뜨거운 냄비를 옮길 때 손잡이로 쓰기에 가장 알맞은 재료는?",
+   "explanation": "나무는 금속보다 열을 잘 전달하지 않아 손이 덜 뜨겁다.",
+   "hint": "열을 천천히 전달하는 재료를 찾자.",
+   "tags": [
+    "heat",
+    "material"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "나무",
+    "구리",
+    "철",
+    "알루미늄"
+   ],
+   "answer": "나무"
+  },
+  {
+   "id": "sci-004",
+   "subject": "science",
+   "grade": 5,
+   "unit": "온도와 열",
+   "objective": "단열을 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "스노리 마을의 집은 벽 사이에 마른풀을 채운다. 그 까닭은?",
+   "explanation": "움직이지 않는 공기층은 열이 빠져나가는 것을 막는다. 이를 단열이라고 한다.",
+   "hint": "솜옷이 따뜻한 까닭과 같다.",
+   "tags": [
+    "heat"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "풀 사이의 공기가 열의 이동을 줄이기 때문에",
+    "풀이 스스로 열을 내기 때문에",
+    "풀이 눈을 녹이기 때문에",
+    "벽이 가벼워지기 때문에"
+   ],
+   "answer": "풀 사이의 공기가 열의 이동을 줄이기 때문에"
+  },
+  {
+   "id": "sci-005",
+   "subject": "science",
+   "grade": 5,
+   "unit": "태양계와 별",
+   "objective": "북극성을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "밤에 길을 잃은 여행자가 북쪽을 찾으려면 어느 별을 보면 될까?",
+   "explanation": "북극성은 거의 항상 북쪽 하늘 같은 자리에 있어 길잡이가 된다.",
+   "hint": "이름에 방향이 들어 있다.",
+   "tags": [
+    "space"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "북극성",
+    "금성",
+    "달",
+    "가장 붉은 별"
+   ],
+   "answer": "북극성"
+  },
+  {
+   "id": "sci-006",
+   "subject": "science",
+   "grade": 5,
+   "unit": "태양계와 별",
+   "objective": "행성과 별의 차이를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "밤하늘의 별과 행성에 대한 설명으로 옳은 것은?",
+   "explanation": "행성은 태양 빛을 반사해 밝게 보인다. 태양은 스스로 빛을 내는 별이다.",
+   "hint": "태양은 별일까, 행성일까?",
+   "tags": [
+    "space"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "별은 스스로 빛을 내고, 행성은 빛을 반사한다",
+    "둘 다 스스로 빛을 낸다",
+    "행성이 별보다 훨씬 크다",
+    "별은 태양 둘레를 돈다"
+   ],
+   "answer": "별은 스스로 빛을 내고, 행성은 빛을 반사한다"
+  },
+  {
+   "id": "sci-007",
+   "subject": "science",
+   "grade": 5,
+   "unit": "태양계와 별",
+   "objective": "태양의 중요성을 안다",
+   "difficulty": 1,
+   "type": "tf",
+   "question": "“태양은 식물이 양분을 만들고 물이 순환하는 데 필요한 에너지를 준다.” 옳을까?",
+   "explanation": "지구의 생물이 쓰는 에너지 대부분은 태양에서 온다.",
+   "hint": "햇빛이 사라진 세상을 상상해 보자.",
+   "tags": [
+    "space"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "O",
+    "X"
+   ],
+   "answer": "O"
+  },
+  {
+   "id": "sci-008",
+   "subject": "science",
+   "grade": 5,
+   "unit": "용해와 용액",
+   "objective": "용해를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "물 100 g에 소금 10 g을 모두 녹였다. 소금물의 무게는?",
+   "explanation": "녹은 소금은 사라진 것이 아니라 물속에 고루 퍼져 있다. 무게는 그대로 더해진다.",
+   "hint": "소금은 사라진 것일까?",
+   "tags": [
+    "solution"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "110 g",
+    "100 g",
+    "90 g",
+    "105 g"
+   ],
+   "answer": "110 g"
+  },
+  {
+   "id": "sci-009",
+   "subject": "science",
+   "grade": 5,
+   "unit": "용해와 용액",
+   "objective": "용해에 영향을 주는 조건을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "약초 가루가 물에 다 녹지 않고 가라앉았다. 더 녹이려면 어떻게 하는 것이 좋을까?",
+   "explanation": "대부분의 가루 물질은 물의 온도가 높을수록 더 많이 녹는다.",
+   "hint": "따뜻한 차에 설탕을 넣을 때를 떠올려 보자.",
+   "tags": [
+    "solution"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "물의 온도를 높인다",
+    "물을 덜어 낸다",
+    "얼음을 넣는다",
+    "가만히 둔다"
+   ],
+   "answer": "물의 온도를 높인다"
+  },
+  {
+   "id": "sci-010",
+   "subject": "science",
+   "grade": 5,
+   "unit": "용해와 용액",
+   "objective": "용액의 진하기를 비교한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "세 비커에 방울토마토를 띄웠더니 가장 높이 떠오른 비커가 있었다. 그 소금물은?",
+   "explanation": "용액이 진할수록 물체가 더 높이 떠오른다.",
+   "hint": "소금이 많이 녹은 바다에서는 몸이 잘 뜬다.",
+   "tags": [
+    "solution"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "가장 진하다",
+    "가장 묽다",
+    "가장 차갑다",
+    "소금이 없다"
+   ],
+   "answer": "가장 진하다"
+  },
+  {
+   "id": "sci-011",
+   "subject": "science",
+   "grade": 5,
+   "unit": "다양한 생물과 환경",
+   "objective": "균류를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "버섯에 대한 설명으로 옳은 것은?",
+   "explanation": "버섯은 균류로, 죽은 나무 등에서 양분을 얻고 포자로 번식한다.",
+   "hint": "버섯은 그늘에서도 잘 자란다.",
+   "tags": [
+    "life"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "햇빛으로 양분을 만들지 못하고 다른 것에서 얻는다",
+    "잎으로 양분을 만든다",
+    "씨를 만들어 퍼진다",
+    "동물이다"
+   ],
+   "answer": "햇빛으로 양분을 만들지 못하고 다른 것에서 얻는다"
+  },
+  {
+   "id": "sci-012",
+   "subject": "science",
+   "grade": 5,
+   "unit": "다양한 생물과 환경",
+   "objective": "세균의 특징을 안다",
+   "difficulty": 2,
+   "type": "tf",
+   "question": "“세균은 모두 해로우므로 전부 없애는 것이 좋다.” 이 주장은 옳을까?",
+   "explanation": "병을 일으키는 세균도 있지만, 음식을 발효시키거나 죽은 생물을 분해하는 이로운 세균도 많다.",
+   "hint": "요구르트와 된장은 무엇이 만들어 줄까?",
+   "tags": [
+    "life"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "O",
+    "X"
+   ],
+   "answer": "X"
+  },
+  {
+   "id": "sci-013",
+   "subject": "science",
+   "grade": 5,
+   "unit": "생물과 환경",
+   "objective": "먹이 사슬을 안다",
+   "difficulty": 1,
+   "type": "order",
+   "question": "먹히는 것부터 먹는 것까지 순서대로 놓아 보자.",
+   "explanation": "풀을 메뚜기가, 메뚜기를 개구리가, 개구리를 뱀이 먹는다. 이처럼 이어진 것을 먹이 사슬이라고 한다.",
+   "hint": "스스로 양분을 만드는 생물이 맨 처음에 온다.",
+   "tags": [
+    "eco"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "풀",
+    "메뚜기",
+    "개구리",
+    "뱀"
+   ],
+   "answer": [
+    "풀",
+    "메뚜기",
+    "개구리",
+    "뱀"
+   ]
+  },
+  {
+   "id": "sci-014",
+   "subject": "science",
+   "grade": 5,
+   "unit": "생물과 환경",
+   "objective": "생태계 평형을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "숲에서 늑대가 모두 사라지면 처음에 일어날 일로 알맞은 것은?",
+   "explanation": "사슴을 잡아먹던 늑대가 없어지면 사슴이 늘어나 먹이인 풀이 줄어든다.",
+   "hint": "늑대는 무엇을 먹고 살았을까?",
+   "tags": [
+    "eco"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "사슴이 늘고 풀과 어린나무가 줄어든다",
+    "사슴이 바로 사라진다",
+    "풀이 더 많아진다",
+    "아무 변화도 없다"
+   ],
+   "answer": "사슴이 늘고 풀과 어린나무가 줄어든다"
+  },
+  {
+   "id": "sci-015",
+   "subject": "science",
+   "grade": 5,
+   "unit": "생물과 환경",
+   "objective": "분해자의 역할을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "낙엽과 죽은 동물을 분해해 흙을 기름지게 하는 생물은?",
+   "explanation": "분해자는 죽은 생물이나 배출물을 분해해 양분을 얻는다. 덕분에 숲에 낙엽이 끝없이 쌓이지 않는다.",
+   "hint": "눈에 잘 보이지 않는 생물일 수 있다.",
+   "tags": [
+    "eco"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "곰팡이와 세균",
+    "토끼와 사슴",
+    "늑대와 매",
+    "풀과 나무"
+   ],
+   "answer": "곰팡이와 세균"
+  },
+  {
+   "id": "sci-016",
+   "subject": "science",
+   "grade": 5,
+   "unit": "생물과 환경",
+   "objective": "생물의 적응을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "선인장의 잎이 가시 모양인 까닭으로 알맞은 것은?",
+   "explanation": "사막은 물이 적으므로 잎이 가시로 변해 물이 빠져나가는 것을 줄이고, 몸도 보호한다.",
+   "hint": "사막에서 가장 귀한 것은 무엇일까?",
+   "tags": [
+    "eco"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "물이 빠져나가는 것을 줄이려고",
+    "빗물을 튕겨 내려고",
+    "햇빛을 만들려고",
+    "벌레를 잡아먹으려고"
+   ],
+   "answer": "물이 빠져나가는 것을 줄이려고"
+  },
+  {
+   "id": "sci-017",
+   "subject": "science",
+   "grade": 5,
+   "unit": "날씨와 우리 생활",
+   "objective": "이슬과 안개를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "맑은 날 이른 아침, 풀잎에 물방울이 맺혔다. 이 현상은?",
+   "explanation": "밤에 차가워진 풀잎에 공기 중의 수증기가 닿아 물방울로 변한 것이다.",
+   "hint": "수증기가 물체 겉에서 물로 변한 것이다.",
+   "tags": [
+    "weather",
+    "state"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "이슬",
+    "서리",
+    "안개",
+    "소나기"
+   ],
+   "answer": "이슬"
+  },
+  {
+   "id": "sci-018",
+   "subject": "science",
+   "grade": 5,
+   "unit": "날씨와 우리 생활",
+   "objective": "기압과 바람을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "바람은 어디에서 어디로 불까?",
+   "explanation": "공기는 기압이 높은 곳에서 낮은 곳으로 움직이며, 이것이 바람이다.",
+   "hint": "풍선 입구를 놓으면 공기가 어디로 나올까?",
+   "tags": [
+    "weather"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "기압이 높은 곳에서 낮은 곳으로",
+    "기압이 낮은 곳에서 높은 곳으로",
+    "언제나 북쪽에서 남쪽으로",
+    "따뜻한 곳에서만"
+   ],
+   "answer": "기압이 높은 곳에서 낮은 곳으로"
+  },
+  {
+   "id": "sci-019",
+   "subject": "science",
+   "grade": 5,
+   "unit": "날씨와 우리 생활",
+   "objective": "바닷바람을 이해한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "맑은 날 낮 해안에서 바람이 바다에서 육지로 부는 까닭은?",
+   "explanation": "낮에는 육지가 바다보다 빨리 데워진다. 육지 위 공기가 올라가면 바다 쪽의 찬 공기가 불어온다.",
+   "hint": "모래밭과 바닷물 중 어느 쪽이 더 뜨거울까?",
+   "tags": [
+    "weather",
+    "heat"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "육지가 더 빨리 데워져 공기가 위로 올라가기 때문에",
+    "바다가 더 빨리 데워지기 때문에",
+    "파도가 공기를 밀기 때문에",
+    "밤이 가까워지기 때문에"
+   ],
+   "answer": "육지가 더 빨리 데워져 공기가 위로 올라가기 때문에"
+  },
+  {
+   "id": "sci-020",
+   "subject": "science",
+   "grade": 5,
+   "unit": "날씨와 우리 생활",
+   "objective": "습도를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "습도가 높은 날 일어나기 쉬운 일은?",
+   "explanation": "습도가 높으면 공기 중에 수증기가 많아 물이 잘 증발하지 않는다.",
+   "hint": "장마철의 빨래를 떠올려 보자.",
+   "tags": [
+    "weather"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "빨래가 잘 마르지 않는다",
+    "불이 나기 쉽다",
+    "피부가 건조해진다",
+    "정전기가 잘 생긴다"
+   ],
+   "answer": "빨래가 잘 마르지 않는다"
+  },
+  {
+   "id": "sci-021",
+   "subject": "science",
+   "grade": 5,
+   "unit": "물체의 운동",
+   "objective": "속력을 구한다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "전령새가 4시간 동안 200 km를 날았다. 속력은 시속 몇 km일까?",
+   "explanation": "속력 = 이동 거리 ÷ 걸린 시간 = 200 ÷ 4 = 시속 50 km이다.",
+   "hint": "거리를 시간으로 나누자.",
+   "tags": [
+    "motion"
+   ],
+   "gameplay": "insight",
+   "answer": 50
+  },
+  {
+   "id": "sci-022",
+   "subject": "science",
+   "grade": 5,
+   "unit": "물체의 운동",
+   "objective": "빠르기를 비교한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "같은 거리를 달린 세 마리 말의 기록이 이다의 말 42초, 상단의 말 45초, 왕궁의 말 40초이다. 가장 빠른 말은?",
+   "explanation": "같은 거리를 이동했을 때는 걸린 시간이 짧을수록 빠르다.",
+   "hint": "시간이 짧은 것이 빠른 것일까, 긴 것이 빠른 것일까?",
+   "tags": [
+    "motion"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "왕궁의 말",
+    "이다의 말",
+    "상단의 말",
+    "알 수 없다"
+   ],
+   "answer": "왕궁의 말"
+  },
+  {
+   "id": "sci-023",
+   "subject": "science",
+   "grade": 5,
+   "unit": "산과 염기",
+   "objective": "산성과 염기성을 구별한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "푸른 리트머스 종이를 붉게 바꾸는 것은?",
+   "explanation": "식초는 산성 용액이다. 산성 용액은 푸른 리트머스 종이를 붉게 바꾼다.",
+   "hint": "신맛이 나는 것은 산성일 때가 많다. (실험실 물질은 맛보면 안 된다.)",
+   "tags": [
+    "acid"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "식초",
+    "비눗물",
+    "석회수",
+    "빨랫비누를 푼 물"
+   ],
+   "answer": "식초"
+  },
+  {
+   "id": "sci-024",
+   "subject": "science",
+   "grade": 5,
+   "unit": "산과 염기",
+   "objective": "용액의 성질을 생활에 쓴다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "생선을 손질한 도마를 식초로 닦으면 비린내가 줄어든다. 그 까닭은?",
+   "explanation": "비린내를 내는 물질은 염기성이다. 산성인 식초를 만나면 그 성질이 약해진다.",
+   "hint": "산성과 염기성이 만나면 서로의 성질이 약해진다.",
+   "tags": [
+    "acid"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "염기성인 비린내 성분을 산성인 식초가 약하게 하므로",
+    "식초가 도마를 하얗게 칠하므로",
+    "식초가 뜨겁기 때문에",
+    "식초가 기름이기 때문에"
+   ],
+   "answer": "염기성인 비린내 성분을 산성인 식초가 약하게 하므로"
+  },
+  {
+   "id": "sci-025",
+   "subject": "science",
+   "grade": 6,
+   "unit": "지구와 달의 운동",
+   "objective": "낮과 밤이 생기는 까닭을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "낮과 밤이 하루에 한 번씩 바뀌는 까닭은?",
+   "explanation": "지구가 하루에 한 바퀴 스스로 도는 것을 자전이라고 한다. 태양 빛을 받는 쪽이 낮이 된다.",
+   "hint": "하루에 한 바퀴 도는 움직임을 찾자.",
+   "tags": [
+    "space"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "지구가 자전하기 때문에",
+    "지구가 공전하기 때문에",
+    "달이 태양을 가리기 때문에",
+    "태양이 지구를 돌기 때문에"
+   ],
+   "answer": "지구가 자전하기 때문에"
+  },
+  {
+   "id": "sci-026",
+   "subject": "science",
+   "grade": 6,
+   "unit": "지구와 달의 운동",
+   "objective": "달의 모양 변화를 안다",
+   "difficulty": 2,
+   "type": "order",
+   "question": "초승달부터 달의 모양이 바뀌는 순서대로 놓아 보자.",
+   "explanation": "달은 약 30일을 주기로 초승달, 상현달, 보름달, 하현달, 그믐달 순서로 바뀐다.",
+   "hint": "점점 차올랐다가 다시 이지러진다.",
+   "tags": [
+    "space"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "초승달",
+    "상현달",
+    "보름달",
+    "하현달",
+    "그믐달"
+   ],
+   "answer": [
+    "초승달",
+    "상현달",
+    "보름달",
+    "하현달",
+    "그믐달"
+   ]
+  },
+  {
+   "id": "sci-027",
+   "subject": "science",
+   "grade": 6,
+   "unit": "여러 가지 기체",
+   "objective": "산소의 성질을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "산소에 대한 설명으로 옳은 것은?",
+   "explanation": "산소는 색과 냄새가 없고, 다른 물질이 타도록 돕는다.",
+   "hint": "불꽃이 더 커지는 기체이다.",
+   "tags": [
+    "gas"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "다른 물질이 타는 것을 돕는다",
+    "불을 끈다",
+    "색이 푸르다",
+    "레몬 냄새가 난다"
+   ],
+   "answer": "다른 물질이 타는 것을 돕는다"
+  },
+  {
+   "id": "sci-028",
+   "subject": "science",
+   "grade": 6,
+   "unit": "여러 가지 기체",
+   "objective": "이산화 탄소의 성질을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "석회수를 뿌옇게 만들고 불을 끄는 성질이 있는 기체는?",
+   "explanation": "이산화 탄소는 석회수를 뿌옇게 하고, 불이 타는 것을 막는 성질이 있어 소화기에 쓰인다.",
+   "hint": "탄산음료 속 거품이 되는 기체이다.",
+   "tags": [
+    "gas"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "이산화 탄소",
+    "산소",
+    "헬륨",
+    "질소"
+   ],
+   "answer": "이산화 탄소"
+  },
+  {
+   "id": "sci-029",
+   "subject": "science",
+   "grade": 6,
+   "unit": "여러 가지 기체",
+   "objective": "온도와 기체의 부피를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "추운 산에서 쪼그라든 가죽 풍선을 따뜻한 방에 들여놓으면?",
+   "explanation": "기체는 온도가 높아지면 부피가 커지고, 낮아지면 작아진다.",
+   "hint": "찌그러진 탁구공을 뜨거운 물에 넣으면 펴진다.",
+   "tags": [
+    "gas",
+    "heat"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "부피가 커진다",
+    "부피가 더 작아진다",
+    "그대로이다",
+    "무거워진다"
+   ],
+   "answer": "부피가 커진다"
+  },
+  {
+   "id": "sci-030",
+   "subject": "science",
+   "grade": 6,
+   "unit": "식물의 구조와 기능",
+   "objective": "광합성을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "식물이 빛을 이용해 양분을 만드는 데 필요한 것은?",
+   "explanation": "식물은 잎에서 빛, 물, 이산화 탄소로 녹말 같은 양분을 만들고 산소를 내보낸다.",
+   "hint": "뿌리로 빨아들이는 것과 잎으로 받아들이는 기체를 생각하자.",
+   "tags": [
+    "plant",
+    "life"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "물과 이산화 탄소",
+    "산소와 소금",
+    "흙과 돌",
+    "질소와 기름"
+   ],
+   "answer": "물과 이산화 탄소"
+  },
+  {
+   "id": "sci-031",
+   "subject": "science",
+   "grade": 6,
+   "unit": "식물의 구조와 기능",
+   "objective": "뿌리와 줄기의 일을 안다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "식물의 각 부분과 하는 일을 이어 보자.",
+   "explanation": "각 부분이 맡은 일을 해야 식물이 자란다.",
+   "hint": "물은 어디로 들어와 어디를 지날까?",
+   "tags": [
+    "plant",
+    "life"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "뿌리",
+     "물을 빨아들인다"
+    ],
+    [
+     "줄기",
+     "물이 지나는 길이 된다"
+    ],
+    [
+     "잎",
+     "양분을 만든다"
+    ],
+    [
+     "꽃",
+     "씨를 만든다"
+    ]
+   ],
+   "answer": [
+    [
+     "뿌리",
+     "물을 빨아들인다"
+    ],
+    [
+     "줄기",
+     "물이 지나는 길이 된다"
+    ],
+    [
+     "잎",
+     "양분을 만든다"
+    ],
+    [
+     "꽃",
+     "씨를 만든다"
+    ]
+   ]
+  },
+  {
+   "id": "sci-032",
+   "subject": "science",
+   "grade": 6,
+   "unit": "식물의 구조와 기능",
+   "objective": "증산 작용을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "식물의 잎에 도달한 물이 수증기가 되어 빠져나가는 일을 무엇이라고 할까?",
+   "explanation": "증산 작용은 뿌리에서 흡수한 물을 끌어 올리고 식물의 온도를 조절한다.",
+   "hint": "잎 표면의 작은 구멍인 기공에서 일어난다.",
+   "tags": [
+    "plant"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "증산 작용",
+    "광합성",
+    "수분",
+    "발아"
+   ],
+   "answer": "증산 작용"
+  },
+  {
+   "id": "sci-033",
+   "subject": "science",
+   "grade": 6,
+   "unit": "빛과 렌즈",
+   "objective": "빛의 굴절을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "물에 넣은 젓가락이 꺾여 보이는 까닭은?",
+   "explanation": "서로 다른 물질의 경계에서 빛이 꺾여 나아가는 현상을 굴절이라고 한다.",
+   "hint": "젓가락을 꺼내면 다시 곧게 보인다.",
+   "tags": [
+    "light"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "빛이 물과 공기의 경계에서 꺾이기 때문에",
+    "젓가락이 부러졌기 때문에",
+    "물이 흔들리기 때문에",
+    "젓가락이 휘어지는 재료여서"
+   ],
+   "answer": "빛이 물과 공기의 경계에서 꺾이기 때문에"
+  },
+  {
+   "id": "sci-034",
+   "subject": "science",
+   "grade": 6,
+   "unit": "빛과 렌즈",
+   "objective": "볼록 렌즈의 특징을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "햇빛을 한곳으로 모을 수 있는 도구는?",
+   "explanation": "볼록 렌즈는 가운데가 두꺼워 햇빛을 한곳에 모은다. 모인 곳은 밝고 온도가 높다.",
+   "hint": "돋보기의 모양을 떠올려 보자.",
+   "tags": [
+    "light"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "볼록 렌즈",
+    "평면거울",
+    "오목 렌즈",
+    "평평한 유리판"
+   ],
+   "answer": "볼록 렌즈"
+  },
+  {
+   "id": "sci-035",
+   "subject": "science",
+   "grade": 5,
+   "unit": "빛의 성질",
+   "objective": "빛의 반사를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "거울에 비스듬히 들어온 빛은 어떻게 될까?",
+   "explanation": "빛이 거울에 부딪히면 들어온 각과 나가는 각의 크기가 같게 방향을 바꾼다.",
+   "hint": "공을 벽에 비스듬히 던지는 모습을 떠올려 보자.",
+   "tags": [
+    "light"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "들어온 각도와 같은 각도로 반사된다",
+    "거울 속으로 사라진다",
+    "언제나 똑바로 되돌아간다",
+    "여러 색으로 바뀐다"
+   ],
+   "answer": "들어온 각도와 같은 각도로 반사된다"
+  },
+  {
+   "id": "sci-036",
+   "subject": "science",
+   "grade": 6,
+   "unit": "전기의 이용",
+   "objective": "전기 회로를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "전구에 불이 켜지려면 회로가 어떻게 되어 있어야 할까?",
+   "explanation": "전기가 흐르려면 전지의 (+)극에서 (-)극까지 길이 끊기지 않아야 한다.",
+   "hint": "한 바퀴 돌아오는 길이 필요하다.",
+   "tags": [
+    "electric"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "전지, 전선, 전구가 끊긴 곳 없이 이어져야 한다",
+    "전선이 한쪽만 이어지면 된다",
+    "전지가 없어도 된다",
+    "전선이 짧아야 한다"
+   ],
+   "answer": "전지, 전선, 전구가 끊긴 곳 없이 이어져야 한다"
+  },
+  {
+   "id": "sci-037",
+   "subject": "science",
+   "grade": 6,
+   "unit": "전기의 이용",
+   "objective": "직렬과 병렬을 비교한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "전구 두 개 가운데 하나를 빼도 나머지 하나가 계속 켜져 있다. 전구는 어떻게 연결되었을까?",
+   "explanation": "병렬연결은 전구마다 길이 따로 있어 하나를 빼도 다른 전구에 전기가 흐른다.",
+   "hint": "길이 한 줄이면 하나만 빠져도 모두 꺼진다.",
+   "tags": [
+    "electric"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "병렬연결",
+    "직렬연결",
+    "연결되지 않았다",
+    "거꾸로 연결"
+   ],
+   "answer": "병렬연결",
+   "diagram": "circuit:par"
+  },
+  {
+   "id": "sci-038",
+   "subject": "science",
+   "grade": 6,
+   "unit": "전기의 이용",
+   "objective": "전지의 연결을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "전구 하나에 전지 두 개를 서로 다른 극끼리 한 줄로 이으면 전지 하나일 때보다?",
+   "explanation": "전지를 직렬로 연결하면 전구가 더 밝아진다.",
+   "hint": "전지를 한 줄로 이은 손전등을 떠올려 보자.",
+   "tags": [
+    "electric"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "더 밝다",
+    "더 어둡다",
+    "꺼진다",
+    "똑같다"
+   ],
+   "answer": "더 밝다",
+   "diagram": "circuit:ser"
+  },
+  {
+   "id": "sci-039",
+   "subject": "science",
+   "grade": 6,
+   "unit": "전기의 이용",
+   "objective": "전자석을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "고철을 옮기는 기중기에 전자석을 쓰는 까닭은?",
+   "explanation": "전자석은 전류를 끊으면 자석의 성질을 잃어 고철을 내려놓을 수 있다.",
+   "hint": "붙였다가 떼려면 무엇이 필요할까?",
+   "tags": [
+    "electric"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "전기가 흐를 때만 자석이 되므로",
+    "언제나 자석이므로",
+    "나무도 붙일 수 있으므로",
+    "가볍기 때문에"
+   ],
+   "answer": "전기가 흐를 때만 자석이 되므로"
+  },
+  {
+   "id": "sci-040",
+   "subject": "science",
+   "grade": 6,
+   "unit": "연소와 소화",
+   "objective": "연소의 조건을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "촛불을 유리병으로 덮으면 꺼지는 까닭은?",
+   "explanation": "연소에는 탈 물질, 산소, 발화점 이상의 온도가 모두 필요하다. 병 안의 산소가 줄면 불이 꺼진다.",
+   "hint": "병 안에서 점점 줄어드는 것은 무엇일까?",
+   "tags": [
+    "fire",
+    "gas"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "산소가 부족해지기 때문에",
+    "초가 녹기 때문에",
+    "유리가 차갑기 때문에",
+    "빛이 막히기 때문에"
+   ],
+   "answer": "산소가 부족해지기 때문에"
+  },
+  {
+   "id": "sci-041",
+   "subject": "science",
+   "grade": 6,
+   "unit": "연소와 소화",
+   "objective": "소화 방법을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "기름에 붙은 불을 끌 때 하면 안 되는 일은?",
+   "explanation": "물을 부으면 기름이 물 위로 퍼져 불이 더 번진다. 산소를 막아야 한다.",
+   "hint": "기름은 물 위에 뜬다.",
+   "tags": [
+    "fire"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "물을 붓는다",
+    "마른 모래를 덮는다",
+    "뚜껑을 덮는다",
+    "소화기를 쓴다"
+   ],
+   "answer": "물을 붓는다"
+  },
+  {
+   "id": "sci-042",
+   "subject": "science",
+   "grade": 6,
+   "unit": "계절의 변화",
+   "objective": "계절이 바뀌는 까닭을 안다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "계절이 바뀌는 까닭으로 옳은 것은?",
+   "explanation": "자전축이 기울어진 채 공전하므로 태양의 남중 고도와 낮의 길이가 달라져 계절이 바뀐다.",
+   "hint": "지구본이 왜 비스듬히 기울어 있는지 생각해 보자.",
+   "tags": [
+    "space"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "지구의 자전축이 기울어진 채 태양 둘레를 공전하기 때문에",
+    "지구가 태양에 가까워졌다 멀어지기 때문에",
+    "달이 태양 빛을 막기 때문에",
+    "태양의 온도가 바뀌기 때문에"
+   ],
+   "answer": "지구의 자전축이 기울어진 채 태양 둘레를 공전하기 때문에"
+  },
+  {
+   "id": "sci-043",
+   "subject": "science",
+   "grade": 6,
+   "unit": "계절의 변화",
+   "objective": "그림자와 태양 고도를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "하루 중 태양이 가장 높이 떴을 때 막대 그림자의 길이는?",
+   "explanation": "태양 고도가 높을수록 그림자는 짧아진다.",
+   "hint": "저녁의 긴 그림자를 떠올려 보자.",
+   "tags": [
+    "space",
+    "light"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "가장 짧다",
+    "가장 길다",
+    "아침과 같다",
+    "사라졌다 나타난다"
+   ],
+   "answer": "가장 짧다"
+  },
+  {
+   "id": "sci-044",
+   "subject": "science",
+   "grade": 6,
+   "unit": "우리 몸의 구조와 기능",
+   "objective": "소화 기관의 순서를 안다",
+   "difficulty": 2,
+   "type": "order",
+   "question": "삼킨 음식이 지나가는 순서대로 놓아 보자.",
+   "explanation": "음식물은 입, 식도, 위, 작은창자, 큰창자를 지나며 잘게 쪼개지고 영양소와 물이 흡수된다.",
+   "hint": "위 다음에는 구불구불하고 긴 창자가 나온다.",
+   "tags": [
+    "body"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "입",
+    "식도",
+    "위",
+    "작은창자",
+    "큰창자"
+   ],
+   "answer": [
+    "입",
+    "식도",
+    "위",
+    "작은창자",
+    "큰창자"
+   ]
+  },
+  {
+   "id": "sci-045",
+   "subject": "science",
+   "grade": 6,
+   "unit": "우리 몸의 구조와 기능",
+   "objective": "기관의 일을 안다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "몸속 기관과 하는 일을 이어 보자.",
+   "explanation": "여러 기관이 함께 일해야 우리 몸이 움직인다.",
+   "hint": "숨을 쉴 때 부풀어 오르는 곳은 어디일까?",
+   "tags": [
+    "body"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "심장",
+     "피를 온몸으로 보낸다"
+    ],
+    [
+     "폐",
+     "산소를 받아들인다"
+    ],
+    [
+     "위",
+     "음식물을 잘게 분해한다"
+    ],
+    [
+     "콩팥",
+     "피 속 노폐물을 거른다"
+    ]
+   ],
+   "answer": [
+    [
+     "심장",
+     "피를 온몸으로 보낸다"
+    ],
+    [
+     "폐",
+     "산소를 받아들인다"
+    ],
+    [
+     "위",
+     "음식물을 잘게 분해한다"
+    ],
+    [
+     "콩팥",
+     "피 속 노폐물을 거른다"
+    ]
+   ]
+  },
+  {
+   "id": "sci-046",
+   "subject": "science",
+   "grade": 5,
+   "unit": "온도와 열",
+   "objective": "물의 상태 변화를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "얼음 동굴 천장에서 떨어지던 물방울이 고드름이 되었다. 이때 일어난 변화는?",
+   "explanation": "물이 얼어 얼음이 되는 것은 액체가 고체로 변하는 것이다.",
+   "hint": "물과 얼음은 각각 어떤 상태일까?",
+   "tags": [
+    "state",
+    "heat"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "액체가 고체로 변했다",
+    "고체가 액체로 변했다",
+    "기체가 액체로 변했다",
+    "액체가 기체로 변했다"
+   ],
+   "answer": "액체가 고체로 변했다"
+  },
+  {
+   "id": "sci-047",
+   "subject": "science",
+   "grade": 5,
+   "unit": "온도와 열",
+   "objective": "얼 때의 부피 변화를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "물이 가득 든 유리병을 한겨울 밖에 두었더니 깨졌다. 까닭은?",
+   "explanation": "물이 얼면 무게는 그대로이지만 부피가 커진다.",
+   "hint": "꽉 찬 병 속에서 무엇이 늘어났을까?",
+   "tags": [
+    "state"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "물이 얼면서 부피가 커졌기 때문에",
+    "물이 얼면서 무거워졌기 때문에",
+    "유리가 녹았기 때문에",
+    "물이 사라졌기 때문에"
+   ],
+   "answer": "물이 얼면서 부피가 커졌기 때문에"
+  },
+  {
+   "id": "sci-048",
+   "subject": "science",
+   "grade": 6,
+   "unit": "식물의 구조와 기능",
+   "objective": "씨가 퍼지는 방법을 안다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "씨와 퍼지는 방법을 이어 보자.",
+   "explanation": "식물은 움직일 수 없어 저마다의 방법으로 씨를 멀리 보낸다.",
+   "hint": "씨의 생김새를 떠올려 보자.",
+   "tags": [
+    "plant"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "민들레",
+     "바람에 날린다"
+    ],
+    [
+     "도깨비바늘",
+     "동물의 털에 붙는다"
+    ],
+    [
+     "봉숭아",
+     "꼬투리가 터진다"
+    ],
+    [
+     "야자",
+     "물에 떠간다"
+    ]
+   ],
+   "answer": [
+    [
+     "민들레",
+     "바람에 날린다"
+    ],
+    [
+     "도깨비바늘",
+     "동물의 털에 붙는다"
+    ],
+    [
+     "봉숭아",
+     "꼬투리가 터진다"
+    ],
+    [
+     "야자",
+     "물에 떠간다"
+    ]
+   ]
+  },
+  {
+   "id": "soc-001",
+   "subject": "social",
+   "grade": 5,
+   "unit": "국토와 지도",
+   "objective": "축척을 활용한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "축척이 1 : 50000인 지도에서 1 cm는 실제로 얼마일까?",
+   "explanation": "1 cm × 50000 = 50000 cm = 500 m이다.",
+   "hint": "100 cm가 1 m이다.",
+   "tags": [
+    "map"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "500 m",
+    "50 m",
+    "5 km",
+    "50 km"
+   ],
+   "answer": "500 m"
+  },
+  {
+   "id": "soc-002",
+   "subject": "social",
+   "grade": 5,
+   "unit": "국토와 지도",
+   "objective": "등고선을 읽는다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "지도에서 등고선 간격이 좁은 곳은 어떤 곳일까?",
+   "explanation": "등고선은 높이가 같은 곳을 이은 선이다. 간격이 좁으면 짧은 거리에서 높이가 빨리 변한다.",
+   "hint": "짧은 거리를 가는데 높이가 많이 변한다면?",
+   "tags": [
+    "map"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "경사가 급하다",
+    "경사가 완만하다",
+    "물이 깊다",
+    "마을이 많다"
+   ],
+   "answer": "경사가 급하다"
+  },
+  {
+   "id": "soc-003",
+   "subject": "social",
+   "grade": 5,
+   "unit": "국토와 지도",
+   "objective": "방위를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "방위표가 없는 지도에서 위쪽은 보통 어느 방향일까?",
+   "explanation": "방위표가 없으면 지도의 위쪽을 북쪽으로 약속한다.",
+   "hint": "지도의 위쪽을 어느 쪽으로 약속할까?",
+   "tags": [
+    "map"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "북쪽",
+    "남쪽",
+    "동쪽",
+    "서쪽"
+   ],
+   "answer": "북쪽"
+  },
+  {
+   "id": "soc-004",
+   "subject": "social",
+   "grade": 5,
+   "unit": "국토와 지도",
+   "objective": "기호를 쓰는 까닭을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "지도에 그림 대신 기호를 쓰는 까닭은?",
+   "explanation": "약속된 기호를 쓰면 좁은 종이에 많은 정보를 알아보기 쉽게 담을 수 있다.",
+   "hint": "건물을 모두 똑같이 그리면 어떻게 될까?",
+   "tags": [
+    "map"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "땅 위의 여러 정보를 간단히 나타내려고",
+    "지도를 어렵게 하려고",
+    "색칠하기 쉬우라고",
+    "종이를 아끼려고"
+   ],
+   "answer": "땅 위의 여러 정보를 간단히 나타내려고"
+  },
+  {
+   "id": "soc-005",
+   "subject": "social",
+   "grade": 5,
+   "unit": "기후와 생활",
+   "objective": "기후와 집의 관계를 안다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "자연환경과 그곳에 어울리는 집을 이어 보자.",
+   "explanation": "사람들은 기후와 구할 수 있는 재료에 맞추어 집을 짓는다.",
+   "hint": "눈이 지붕에 쌓이면 어떻게 될까?",
+   "tags": [
+    "climate"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "비가 거의 오지 않는 사막",
+     "평평한 흙집"
+    ],
+    [
+     "눈이 많이 오는 산지",
+     "지붕이 가파른 집"
+    ],
+    [
+     "덥고 습한 숲",
+     "바닥을 띄운 집"
+    ],
+    [
+     "풀을 따라 옮겨 다니는 초원",
+     "걷어서 옮기는 천막집"
+    ]
+   ],
+   "answer": [
+    [
+     "비가 거의 오지 않는 사막",
+     "평평한 흙집"
+    ],
+    [
+     "눈이 많이 오는 산지",
+     "지붕이 가파른 집"
+    ],
+    [
+     "덥고 습한 숲",
+     "바닥을 띄운 집"
+    ],
+    [
+     "풀을 따라 옮겨 다니는 초원",
+     "걷어서 옮기는 천막집"
+    ]
+   ]
+  },
+  {
+   "id": "soc-006",
+   "subject": "social",
+   "grade": 5,
+   "unit": "기후와 생활",
+   "objective": "강수량과 농업을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "여름에 비가 많이 오고 겨울에 메마른 지역에서 미리 해 두면 좋은 일은?",
+   "explanation": "계절에 따라 비의 양이 크게 다르면 물을 모아 두었다가 쓰는 시설이 필요하다.",
+   "hint": "비가 많을 때와 적을 때의 차이를 줄이려면?",
+   "tags": [
+    "climate"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "저수지를 만들어 여름에 물을 모아 둔다",
+    "겨울에만 농사를 짓는다",
+    "강을 메운다",
+    "나무를 모두 벤다"
+   ],
+   "answer": "저수지를 만들어 여름에 물을 모아 둔다"
+  },
+  {
+   "id": "soc-007",
+   "subject": "social",
+   "grade": 5,
+   "unit": "기후와 생활",
+   "objective": "지형과 산업을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "항구 도시 포르타 마레에서 발달하기 좋은 산업은?",
+   "explanation": "바다와 맞닿은 곳은 고기잡이와 배를 이용한 물건 나르기에 알맞다.",
+   "hint": "바다가 있으면 무엇을 하기 좋을까?",
+   "tags": [
+    "climate",
+    "map"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "어업과 무역",
+    "눈썰매장",
+    "밀 농사",
+    "광업"
+   ],
+   "answer": "어업과 무역"
+  },
+  {
+   "id": "soc-008",
+   "subject": "social",
+   "grade": 5,
+   "unit": "자연재해",
+   "objective": "재해에 대비한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "땅이 흔들리기 시작했을 때 건물 안에서 가장 먼저 할 일은?",
+   "explanation": "지진이 나면 떨어지는 물건에서 머리와 몸을 보호하고, 흔들림이 멈춘 뒤 계단으로 대피한다.",
+   "hint": "머리 위에서 무엇이 떨어질 수 있을까?",
+   "tags": [
+    "safety"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "튼튼한 탁자 아래에서 머리를 보호한다",
+    "창가로 달려간다",
+    "승강기를 탄다",
+    "무거운 선반을 붙잡는다"
+   ],
+   "answer": "튼튼한 탁자 아래에서 머리를 보호한다"
+  },
+  {
+   "id": "soc-009",
+   "subject": "social",
+   "grade": 5,
+   "unit": "자연재해",
+   "objective": "재해의 원인을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "산의 나무를 한꺼번에 많이 베어 내면 큰비가 올 때 위험해지는 까닭은?",
+   "explanation": "나무뿌리는 흙을 붙잡고 숲은 빗물을 머금는다. 숲이 사라지면 흙이 쓸려 내려오기 쉽다.",
+   "hint": "뿌리는 땅속에서 무엇을 붙잡고 있을까?",
+   "tags": [
+    "safety",
+    "eco"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "흙을 붙잡아 주는 뿌리가 없어져 산사태가 나기 쉬워서",
+    "나무가 비를 만들기 때문에",
+    "산이 낮아지기 때문에",
+    "구름이 사라지기 때문에"
+   ],
+   "answer": "흙을 붙잡아 주는 뿌리가 없어져 산사태가 나기 쉬워서"
+  },
+  {
+   "id": "soc-010",
+   "subject": "social",
+   "grade": 5,
+   "unit": "인권과 법",
+   "objective": "인권의 뜻을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "인권에 대한 설명으로 옳은 것은?",
+   "explanation": "인권은 나이, 성별, 재산, 출신에 관계없이 모든 사람이 존중받을 권리이다.",
+   "hint": "어린이에게도 있을까?",
+   "tags": [
+    "right"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "사람이면 누구나 태어나면서부터 갖는 권리이다",
+    "어른만 갖는다",
+    "돈을 내면 생긴다",
+    "왕이 정해 준 사람만 갖는다"
+   ],
+   "answer": "사람이면 누구나 태어나면서부터 갖는 권리이다"
+  },
+  {
+   "id": "soc-011",
+   "subject": "social",
+   "grade": 5,
+   "unit": "인권과 법",
+   "objective": "법의 역할을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "마을에 법이 필요한 까닭으로 알맞은 것은?",
+   "explanation": "법은 모두가 지키기로 약속한 규칙이며, 권리를 보호하고 사회 질서를 지킨다.",
+   "hint": "법이 없다면 다툼을 어떻게 해결하게 될까?",
+   "tags": [
+    "right",
+    "rule"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "사람들의 권리를 지키고 다툼을 공정하게 풀기 위해",
+    "힘센 사람이 이기도록",
+    "규칙을 어렵게 하려고",
+    "벌금을 모으려고"
+   ],
+   "answer": "사람들의 권리를 지키고 다툼을 공정하게 풀기 위해"
+  },
+  {
+   "id": "soc-012",
+   "subject": "social",
+   "grade": 5,
+   "unit": "인권과 법",
+   "objective": "권리와 의무를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "우물물을 마실 권리가 있는 마을 사람들이 함께 지켜야 할 의무로 알맞은 것은?",
+   "explanation": "권리를 누리려면 다른 사람의 권리도 존중하는 의무를 함께 지켜야 한다.",
+   "hint": "모두가 계속 물을 마시려면 어떻게 해야 할까?",
+   "tags": [
+    "right",
+    "rule"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "우물을 깨끗이 쓰고 함께 돌본다",
+    "물을 혼자 많이 가져간다",
+    "우물 앞에서 돈을 받는다",
+    "물을 마시지 않는다"
+   ],
+   "answer": "우물을 깨끗이 쓰고 함께 돌본다"
+  },
+  {
+   "id": "soc-013",
+   "subject": "social",
+   "grade": 5,
+   "unit": "인권과 법",
+   "objective": "장애를 배려하는 시설을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "도서관 계단 옆에 경사로를 만든 까닭은?",
+   "explanation": "누구나 불편 없이 시설을 쓸 수 있게 하는 것은 인권을 지키는 일이다.",
+   "hint": "계단만 있으면 누가 들어가기 어려울까?",
+   "tags": [
+    "right"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "바퀴 의자를 쓰는 사람도 드나들 수 있게",
+    "보기 좋으라고",
+    "책을 굴리려고",
+    "계단이 부족해서"
+   ],
+   "answer": "바퀴 의자를 쓰는 사람도 드나들 수 있게"
+  },
+  {
+   "id": "soc-014",
+   "subject": "social",
+   "grade": 5,
+   "unit": "옛사람들의 삶과 문화",
+   "objective": "유물로 생활을 짐작한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "무덤에서 곡식을 가는 돌과 낫 모양 돌칼이 나왔다. 이 사람들의 생활은?",
+   "explanation": "곡식을 거두고 갈던 도구는 농사를 지었다는 증거이다.",
+   "hint": "이 도구로 무엇을 했을까?",
+   "tags": [
+    "history",
+    "evidence"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "농사를 지었다",
+    "바다에서만 살았다",
+    "글을 썼다",
+    "쇠를 녹였다"
+   ],
+   "answer": "농사를 지었다"
+  },
+  {
+   "id": "soc-015",
+   "subject": "social",
+   "grade": 5,
+   "unit": "옛사람들의 삶과 문화",
+   "objective": "역사 자료를 구별한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "사건을 겪은 사람이 그날 쓴 일기와, 삼백 년 뒤에 쓴 이야기책이 있다. 옳은 설명은?",
+   "explanation": "당시 기록은 생생하지만 쓴 사람의 처지가 담기고, 뒤에 쓴 책도 해석이 들어간다. 함께 견주어 읽는다.",
+   "hint": "누가, 언제 썼는지가 왜 중요할까?",
+   "tags": [
+    "history",
+    "evidence"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "둘 다 쓴 사람의 관점을 살피며 읽어야 한다",
+    "일기는 언제나 틀리다",
+    "이야기책만 믿으면 된다",
+    "오래된 것은 볼 필요가 없다"
+   ],
+   "answer": "둘 다 쓴 사람의 관점을 살피며 읽어야 한다"
+  },
+  {
+   "id": "soc-016",
+   "subject": "social",
+   "grade": 5,
+   "unit": "옛사람들의 삶과 문화",
+   "objective": "훈민정음의 가치를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "세종 대왕이 훈민정음을 만든 까닭으로 알려진 것은?",
+   "explanation": "훈민정음은 ‘백성을 가르치는 바른 소리’라는 뜻이다. 한자를 모르는 백성을 위해 만들었다고 전한다.",
+   "hint": "이름에 들어 있는 ‘훈민’의 뜻을 생각해 보자.",
+   "tags": [
+    "history"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "백성이 쉽게 글을 익혀 뜻을 전할 수 있도록",
+    "외국에 팔려고",
+    "신하들만 쓰려고",
+    "그림을 대신하려고"
+   ],
+   "answer": "백성이 쉽게 글을 익혀 뜻을 전할 수 있도록"
+  },
+  {
+   "id": "soc-017",
+   "subject": "social",
+   "grade": 5,
+   "unit": "옛사람들의 삶과 문화",
+   "objective": "측우기의 쓰임을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "조선 시대에 비가 내린 양을 재던 기구는?",
+   "explanation": "측우기는 세종 때 만들어졌다. 고을마다 비의 양을 재어 농사에 활용하려 했다.",
+   "hint": "이름에 비를 뜻하는 ‘우(雨)’가 들어 있다.",
+   "tags": [
+    "history",
+    "weather"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "측우기",
+    "해시계",
+    "나침반",
+    "거중기"
+   ],
+   "answer": "측우기"
+  },
+  {
+   "id": "soc-018",
+   "subject": "social",
+   "grade": 5,
+   "unit": "사회의 변화",
+   "objective": "문화의 다양성을 존중한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "손으로 음식을 먹는 여행자를 만났을 때 바람직한 태도는?",
+   "explanation": "문화는 자연환경과 역사에 따라 다르게 발달한 것이다. 좋고 나쁨으로 나눌 수 없다.",
+   "hint": "우리 문화를 낯설어하는 사람이 있다면 어떤 말을 듣고 싶을까?",
+   "tags": [
+    "culture"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "그 문화에 담긴 까닭을 알아보고 존중한다",
+    "더럽다고 말한다",
+    "억지로 숟가락을 쥐여 준다",
+    "자리를 피한다"
+   ],
+   "answer": "그 문화에 담긴 까닭을 알아보고 존중한다"
+  },
+  {
+   "id": "soc-019",
+   "subject": "social",
+   "grade": 6,
+   "unit": "경제 활동",
+   "objective": "합리적 선택을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "같은 품질의 밧줄을 ㉠ 가게는 5 m에 20닢, ㉡ 가게는 8 m에 28닢에 판다. 1 m 값이 더 싼 곳은?",
+   "explanation": "㉠은 1 m에 4닢, ㉡은 3.5닢이다. 단위 가격을 비교하면 합리적으로 고를 수 있다.",
+   "hint": "1 m에 얼마인지 각각 구해 보자.",
+   "tags": [
+    "trade",
+    "economy"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "㉡ 가게",
+    "㉠ 가게",
+    "둘이 같다",
+    "알 수 없다"
+   ],
+   "answer": "㉡ 가게"
+  },
+  {
+   "id": "soc-020",
+   "subject": "social",
+   "grade": 6,
+   "unit": "경제 활동",
+   "objective": "가격이 정해지는 원리를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "흉년이 들어 밀이 적게 났다. 사려는 사람은 그대로라면 밀값은?",
+   "explanation": "팔려는 양이 줄고 사려는 양이 그대로이면 값이 오른다.",
+   "hint": "귀해진 물건의 값은 어떻게 될까?",
+   "tags": [
+    "economy",
+    "trade"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "오른다",
+    "내린다",
+    "그대로이다",
+    "없어진다"
+   ],
+   "answer": "오른다"
+  },
+  {
+   "id": "soc-021",
+   "subject": "social",
+   "grade": 6,
+   "unit": "경제 활동",
+   "objective": "공정한 경쟁을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "빵집 세 곳이 몰래 짜고 빵값을 똑같이 크게 올렸다. 문제가 되는 까닭은?",
+   "explanation": "서로 짜고 값을 올리는 일은 소비자에게 피해를 준다. 그래서 나라에서 막는다.",
+   "hint": "누가 손해를 볼까?",
+   "tags": [
+    "economy",
+    "rule"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "소비자가 비싼 값을 치르게 되고 공정한 경쟁이 사라지므로",
+    "빵이 맛있어지므로",
+    "빵집이 많아지므로",
+    "밀이 줄어들므로"
+   ],
+   "answer": "소비자가 비싼 값을 치르게 되고 공정한 경쟁이 사라지므로"
+  },
+  {
+   "id": "soc-022",
+   "subject": "social",
+   "grade": 6,
+   "unit": "경제 활동",
+   "objective": "무역의 까닭을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "나라와 나라가 물건을 사고파는 까닭은?",
+   "explanation": "저마다 더 잘 만들 수 있는 것을 만들어 바꾸면 서로에게 이롭다.",
+   "hint": "사막 도시는 생선을, 항구 도시는 향신료를 어떻게 구할까?",
+   "tags": [
+    "economy",
+    "trade"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "자연환경과 기술이 달라 잘 만드는 것이 서로 다르기 때문에",
+    "물건이 너무 가벼워서",
+    "배가 많아서",
+    "말이 통하지 않아서"
+   ],
+   "answer": "자연환경과 기술이 달라 잘 만드는 것이 서로 다르기 때문에"
+  },
+  {
+   "id": "soc-023",
+   "subject": "social",
+   "grade": 6,
+   "unit": "경제 활동",
+   "objective": "수출과 수입을 구별한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "포르타 마레가 다른 나라에 소금을 팔았다. 이것은?",
+   "explanation": "다른 나라에 물건을 파는 것은 수출, 사 오는 것은 수입이다.",
+   "hint": "물건이 나갔을까, 들어왔을까?",
+   "tags": [
+    "economy"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "수출",
+    "수입",
+    "저축",
+    "기부"
+   ],
+   "answer": "수출"
+  },
+  {
+   "id": "soc-024",
+   "subject": "social",
+   "grade": 6,
+   "unit": "경제 활동",
+   "objective": "기업과 가계를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "가계와 기업의 관계로 옳은 것은?",
+   "explanation": "가계는 기업에 일할 사람을 보내고 소득을 얻어 소비한다. 기업은 물건을 만들어 이윤을 얻는다.",
+   "hint": "돈과 물건이 돌고 도는 모습을 그려 보자.",
+   "tags": [
+    "economy"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "가계는 일하고 받은 소득으로 기업의 물건을 산다",
+    "가계는 물건을 만들기만 한다",
+    "기업은 돈을 쓰지 않는다",
+    "둘은 관계가 없다"
+   ],
+   "answer": "가계는 일하고 받은 소득으로 기업의 물건을 산다"
+  },
+  {
+   "id": "soc-025",
+   "subject": "social",
+   "grade": 6,
+   "unit": "민주주의",
+   "objective": "다수결의 뜻을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "마을 회의에서 다수결로 정할 때 꼭 지켜야 할 태도는?",
+   "explanation": "다수결은 쉽게 결정하는 방법이지만 언제나 옳은 것은 아니다. 소수 의견을 존중해야 한다.",
+   "hint": "많은 사람이 틀릴 수도 있을까?",
+   "tags": [
+    "rule",
+    "discuss"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "소수의 의견도 존중하고 충분히 이야기한다",
+    "적은 쪽은 말하지 못하게 한다",
+    "빨리 끝내기만 하면 된다",
+    "목소리 큰 사람을 따른다"
+   ],
+   "answer": "소수의 의견도 존중하고 충분히 이야기한다"
+  },
+  {
+   "id": "soc-026",
+   "subject": "social",
+   "grade": 6,
+   "unit": "민주주의",
+   "objective": "대화와 타협을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "두 마을이 한 강물을 두고 다툰다. 가장 민주적인 해결은?",
+   "explanation": "대화와 타협은 서로 조금씩 양보해 모두가 받아들일 방법을 찾는 과정이다.",
+   "hint": "두 마을이 모두 살아갈 방법은?",
+   "tags": [
+    "rule",
+    "discuss"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "만나서 서로의 사정을 듣고 물 쓰는 시간을 나눈다",
+    "힘센 마을이 모두 쓴다",
+    "강을 메운다",
+    "아무도 쓰지 못하게 한다"
+   ],
+   "answer": "만나서 서로의 사정을 듣고 물 쓰는 시간을 나눈다"
+  },
+  {
+   "id": "soc-027",
+   "subject": "social",
+   "grade": 6,
+   "unit": "민주주의",
+   "objective": "권력을 나누는 까닭을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "법을 만드는 일, 나라 살림을 하는 일, 재판하는 일을 서로 다른 기관이 맡는 까닭은?",
+   "explanation": "권력을 나누면 서로 견제하고 균형을 이루어 국민의 권리를 지킬 수 있다. 이를 삼권 분립이라고 한다.",
+   "hint": "한 사람이 모든 일을 정한다면 어떤 일이 생길까?",
+   "tags": [
+    "rule"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "한곳에 힘이 몰리는 것을 막으려고",
+    "일을 느리게 하려고",
+    "건물을 많이 지으려고",
+    "사람을 많이 뽑으려고"
+   ],
+   "answer": "한곳에 힘이 몰리는 것을 막으려고"
+  },
+  {
+   "id": "soc-028",
+   "subject": "social",
+   "grade": 6,
+   "unit": "민주주의",
+   "objective": "선거의 원칙을 안다",
+   "difficulty": 2,
+   "type": "match",
+   "question": "선거의 원칙과 뜻을 이어 보자.",
+   "explanation": "네 가지 원칙은 공정한 선거를 위한 약속이다.",
+   "hint": "“평등”은 표의 가치가 같다는 뜻이다.",
+   "tags": [
+    "rule"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "보통 선거",
+     "일정한 나이가 되면 누구나 투표한다"
+    ],
+    [
+     "평등 선거",
+     "한 사람이 똑같이 한 표씩 갖는다"
+    ],
+    [
+     "직접 선거",
+     "자기가 직접 투표한다"
+    ],
+    [
+     "비밀 선거",
+     "누구를 뽑았는지 알리지 않는다"
+    ]
+   ],
+   "answer": [
+    [
+     "보통 선거",
+     "일정한 나이가 되면 누구나 투표한다"
+    ],
+    [
+     "평등 선거",
+     "한 사람이 똑같이 한 표씩 갖는다"
+    ],
+    [
+     "직접 선거",
+     "자기가 직접 투표한다"
+    ],
+    [
+     "비밀 선거",
+     "누구를 뽑았는지 알리지 않는다"
+    ]
+   ]
+  },
+  {
+   "id": "soc-029",
+   "subject": "social",
+   "grade": 6,
+   "unit": "세계의 자연환경",
+   "objective": "기후대를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "적도 가까운 곳에서 극지방으로 갈수록 기온은 대체로?",
+   "explanation": "적도 부근은 태양이 높이 떠 햇빛을 많이 받고, 극지방으로 갈수록 비스듬히 받아 기온이 낮아진다.",
+   "hint": "열대, 온대, 한대의 순서를 떠올려 보자.",
+   "tags": [
+    "climate",
+    "map"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "낮아진다",
+    "높아진다",
+    "변하지 않는다",
+    "갑자기 높아진다"
+   ],
+   "answer": "낮아진다"
+  },
+  {
+   "id": "soc-030",
+   "subject": "social",
+   "grade": 6,
+   "unit": "세계의 자연환경",
+   "objective": "세계 지도를 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "지구본과 세계 지도의 차이로 옳은 것은?",
+   "explanation": "둥근 것을 평평하게 펴면 모양, 넓이, 거리 가운데 일부가 달라질 수밖에 없다.",
+   "hint": "귤껍질을 평평하게 펴면 어떻게 될까?",
+   "tags": [
+    "map"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "세계 지도는 둥근 지구를 평면에 옮겨 모양이나 넓이가 실제와 다르기도 하다",
+    "지구본은 납작하다",
+    "세계 지도는 틀림이 전혀 없다",
+    "지구본에는 바다가 없다"
+   ],
+   "answer": "세계 지도는 둥근 지구를 평면에 옮겨 모양이나 넓이가 실제와 다르기도 하다"
+  },
+  {
+   "id": "soc-031",
+   "subject": "social",
+   "grade": 6,
+   "unit": "지구촌의 문제",
+   "objective": "환경 문제를 해결한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "강 위쪽 마을의 폐수가 아래쪽 마을까지 흘러왔다. 이 문제에서 알 수 있는 것은?",
+   "explanation": "오염은 경계를 넘어 퍼지므로 관련된 모두가 협력해야 한다.",
+   "hint": "강물은 마을 경계에서 멈출까?",
+   "tags": [
+    "eco",
+    "discuss"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "환경 문제는 여러 곳이 함께 풀어야 한다",
+    "위쪽 마을만의 일이다",
+    "아래쪽 마을이 이사하면 된다",
+    "시간이 지나면 저절로 해결된다"
+   ],
+   "answer": "환경 문제는 여러 곳이 함께 풀어야 한다"
+  },
+  {
+   "id": "soc-032",
+   "subject": "social",
+   "grade": 6,
+   "unit": "지구촌의 문제",
+   "objective": "지속 가능한 생활을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "숲을 오래도록 함께 쓰기 위한 방법으로 알맞은 것은?",
+   "explanation": "지금 세대의 필요를 채우면서 다음 세대가 쓸 자원도 남겨 두는 것이 지속 가능한 생활이다.",
+   "hint": "우리 다음 사람들도 숲을 쓸 수 있어야 한다.",
+   "tags": [
+    "eco"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "벤 만큼 어린나무를 심고 가꾼다",
+    "필요하지 않아도 모두 벤다",
+    "숲에 아무도 들어가지 못하게 한다",
+    "큰 나무만 골라 모두 벤다"
+   ],
+   "answer": "벤 만큼 어린나무를 심고 가꾼다"
+  },
+  {
+   "id": "soc-033",
+   "subject": "social",
+   "grade": 6,
+   "unit": "지구촌의 문제",
+   "objective": "평화를 위한 노력을 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "나라 사이의 다툼을 평화롭게 풀기 위해 여러 나라가 모여 만든 국제기구는?",
+   "explanation": "국제 연합은 지구촌의 평화 유지와 협력을 위해 1945년에 만들어졌다.",
+   "hint": "영어 약자로 UN이라고 한다.",
+   "tags": [
+    "history",
+    "discuss"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "국제 연합(UN)",
+    "올림픽",
+    "세계 지도",
+    "무역선"
+   ],
+   "answer": "국제 연합(UN)"
+  },
+  {
+   "id": "soc-034",
+   "subject": "social",
+   "grade": 5,
+   "unit": "옛사람들의 삶과 문화",
+   "objective": "문화유산을 보호한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "오래된 유적을 찾았을 때 바람직한 행동은?",
+   "explanation": "유물은 놓인 자리와 상태도 중요한 정보이다. 함부로 옮기면 정보가 사라진다.",
+   "hint": "유물이 놓인 자리는 무엇을 알려 줄까?",
+   "tags": [
+    "history"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "만지지 않고 위치를 기록해 전문가에게 알린다",
+    "마음에 드는 것을 가져간다",
+    "이름을 새긴다",
+    "깨끗이 씻어 놓는다"
+   ],
+   "answer": "만지지 않고 위치를 기록해 전문가에게 알린다"
+  },
+  {
+   "id": "soc-035",
+   "subject": "social",
+   "grade": 5,
+   "unit": "옛사람들의 삶과 문화",
+   "objective": "시간 순서로 정리한다",
+   "difficulty": 2,
+   "type": "order",
+   "question": "우리 역사 속 나라를 세워진 순서대로 놓아 보자.",
+   "explanation": "고조선은 우리 역사 최초의 나라이고, 삼국 시대의 고구려, 후삼국을 통일한 고려, 그 뒤를 이은 조선 순서이다.",
+   "hint": "고려와 조선 중 어느 나라가 먼저일까?",
+   "tags": [
+    "history"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "고조선",
+    "고구려",
+    "고려",
+    "조선"
+   ],
+   "answer": [
+    "고조선",
+    "고구려",
+    "고려",
+    "조선"
+   ]
+  },
+  {
+   "id": "soc-036",
+   "subject": "social",
+   "grade": 6,
+   "unit": "민주주의",
+   "objective": "시민의 참여를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "시민이 사회 문제를 해결하기 위해 할 수 있는 일로 알맞지 않은 것은?",
+   "explanation": "민주주의에서 시민은 평화롭고 법에 맞는 방법으로 참여해야 한다.",
+   "hint": "다른 사람의 권리를 해치는 방법을 찾자.",
+   "tags": [
+    "right",
+    "rule"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "다른 의견을 가진 사람을 위협한다",
+    "공공 기관에 의견을 낸다",
+    "서명 운동을 한다",
+    "토론회에 참여한다"
+   ],
+   "answer": "다른 의견을 가진 사람을 위협한다"
+  },
+  {
+   "id": "eng-001",
+   "subject": "english",
+   "grade": 5,
+   "unit": "길 묻기",
+   "objective": "길을 안내하는 말을 이해한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "여행자가 묻는다. “Where is the inn?” 알맞은 대답은?",
+   "explanation": "“여관이 어디 있나요?”라는 물음에는 길을 알려 준다. “똑바로 가서 왼쪽으로 도세요.”",
+   "hint": "Where는 장소를 묻는 말이다.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "Go straight and turn left.",
+    "It is ten coins.",
+    "I am a sailor.",
+    "Yes, I can."
+   ],
+   "answer": "Go straight and turn left."
+  },
+  {
+   "id": "eng-002",
+   "subject": "english",
+   "grade": 5,
+   "unit": "길 묻기",
+   "objective": "방향 표현을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“Turn right at the well.”을 따르려면?",
+   "explanation": "turn right는 “오른쪽으로 돌다”, well은 “우물”이라는 뜻이다.",
+   "hint": "right와 left를 구별하자.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "우물에서 오른쪽으로 돈다",
+    "우물에서 왼쪽으로 돈다",
+    "우물을 지나 똑바로 간다",
+    "우물로 돌아온다"
+   ],
+   "answer": "우물에서 오른쪽으로 돈다"
+  },
+  {
+   "id": "eng-003",
+   "subject": "english",
+   "grade": 5,
+   "unit": "물건 사기",
+   "objective": "가격을 묻고 답한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "상인에게 값을 물을 때 알맞은 말은?",
+   "explanation": "How much는 값이나 양을 물을 때 쓴다.",
+   "hint": "much는 “많이”라는 뜻이다.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "How much is it?",
+    "How old are you?",
+    "What time is it?",
+    "Who is he?"
+   ],
+   "answer": "How much is it?"
+  },
+  {
+   "id": "eng-004",
+   "subject": "english",
+   "grade": 5,
+   "unit": "물건 사기",
+   "objective": "가격 표현을 이해한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "“One apple is three coins. I want five apples.” 손님은 동전을 몇 개 내야 할까?",
+   "explanation": "사과 한 개가 3닢이고 다섯 개를 원하므로 3×5 = 15닢이다.",
+   "hint": "three와 five를 찾자.",
+   "tags": [
+    "trade"
+   ],
+   "gameplay": "insight",
+   "answer": 15
+  },
+  {
+   "id": "eng-005",
+   "subject": "english",
+   "grade": 5,
+   "unit": "하루 일과",
+   "objective": "시각을 말한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“The ship leaves at seven thirty.” 배가 떠나는 시각은?",
+   "explanation": "seven thirty는 7시 30분이다. leave는 “떠나다”라는 뜻이다.",
+   "hint": "thirty와 thirteen을 구별하자.",
+   "tags": [
+    "time"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "7시 30분",
+    "7시 13분",
+    "6시 30분",
+    "11시 30분"
+   ],
+   "answer": "7시 30분"
+  },
+  {
+   "id": "eng-006",
+   "subject": "english",
+   "grade": 5,
+   "unit": "하루 일과",
+   "objective": "반복되는 일을 말한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“I water the flowers every morning.” 이 사람이 아침마다 하는 일은?",
+   "explanation": "water는 “물”이라는 뜻도 있지만 여기서는 “물을 주다”라는 동작이다.",
+   "hint": "water 다음에 flowers가 온다.",
+   "tags": [
+    "time"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "꽃에 물을 준다",
+    "꽃을 꺾는다",
+    "물을 마신다",
+    "아침을 만든다"
+   ],
+   "answer": "꽃에 물을 준다"
+  },
+  {
+   "id": "eng-007",
+   "subject": "english",
+   "grade": 5,
+   "unit": "좋아하는 것",
+   "objective": "취향을 묻고 답한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“What is your favorite season?”에 알맞은 대답은?",
+   "explanation": "season은 “계절”이다. “나는 겨울을 좋아해.”가 알맞다.",
+   "hint": "season은 봄, 여름, 가을, 겨울이다.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "I like winter.",
+    "I am hungry.",
+    "It is Monday.",
+    "She is my friend."
+   ],
+   "answer": "I like winter."
+  },
+  {
+   "id": "eng-008",
+   "subject": "english",
+   "grade": 5,
+   "unit": "할 수 있는 일",
+   "objective": "능력을 묻고 답한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“Can you swim?”이라는 물음에 할 수 없다고 답하려면?",
+   "explanation": "Can you ~?에는 Yes, I can. 또는 No, I can't.로 답한다.",
+   "hint": "can의 부정은 can't이다.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "No, I can't.",
+    "Yes, I can.",
+    "No, I don't like it.",
+    "Yes, please."
+   ],
+   "answer": "No, I can't."
+  },
+  {
+   "id": "eng-009",
+   "subject": "english",
+   "grade": 5,
+   "unit": "허락과 금지",
+   "objective": "금지 표현을 이해한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "문 앞에 “Do not touch.”라고 적혀 있다. 무슨 뜻일까?",
+   "explanation": "Do not + 동작은 “~하지 마시오”라는 뜻이다. touch는 “만지다”이다.",
+   "hint": "Do not은 금지를 나타낸다.",
+   "tags": [
+    "sign"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "만지지 마시오",
+    "들어오시오",
+    "조용히 하시오",
+    "미시오"
+   ],
+   "answer": "만지지 마시오"
+  },
+  {
+   "id": "eng-010",
+   "subject": "english",
+   "grade": 5,
+   "unit": "허락과 금지",
+   "objective": "안내 표지를 이해한다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "표지와 뜻을 이어 보자.",
+   "explanation": "여행하면서 자주 만나는 표지이다.",
+   "hint": "DANGER는 빨간색으로 쓰는 일이 많다.",
+   "tags": [
+    "sign"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "EXIT",
+     "나가는 곳"
+    ],
+    [
+     "DANGER",
+     "위험"
+    ],
+    [
+     "OPEN",
+     "열림"
+    ],
+    [
+     "QUIET",
+     "조용히"
+    ]
+   ],
+   "answer": [
+    [
+     "EXIT",
+     "나가는 곳"
+    ],
+    [
+     "DANGER",
+     "위험"
+    ],
+    [
+     "OPEN",
+     "열림"
+    ],
+    [
+     "QUIET",
+     "조용히"
+    ]
+   ]
+  },
+  {
+   "id": "eng-011",
+   "subject": "english",
+   "grade": 6,
+   "unit": "과거의 일",
+   "objective": "과거 표현을 이해한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "편지에 “I found an old map yesterday.”라고 적혀 있다. 어제 일어난 일은?",
+   "explanation": "found는 find(찾다)의 과거형이다. yesterday는 “어제”이다.",
+   "hint": "old와 yesterday의 뜻을 떠올려 보자.",
+   "tags": [
+    "letter"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "오래된 지도를 찾았다",
+    "새 지도를 그렸다",
+    "지도를 잃어버렸다",
+    "지도를 팔았다"
+   ],
+   "answer": "오래된 지도를 찾았다"
+  },
+  {
+   "id": "eng-012",
+   "subject": "english",
+   "grade": 6,
+   "unit": "과거의 일",
+   "objective": "과거 표현을 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“She went to the desert last winter.” 그녀가 사막에 간 때는?",
+   "explanation": "last winter는 “지난겨울”이다. went는 go의 과거형이다.",
+   "hint": "last는 “지난”이라는 뜻이다.",
+   "tags": [
+    "letter"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "지난겨울",
+    "이번 여름",
+    "내일",
+    "매일"
+   ],
+   "answer": "지난겨울"
+  },
+  {
+   "id": "eng-013",
+   "subject": "english",
+   "grade": 6,
+   "unit": "미래의 계획",
+   "objective": "계획을 말한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“I will meet you at the bridge tomorrow.” 이 약속의 내용은?",
+   "explanation": "will은 앞으로 할 일을 나타낸다. bridge는 “다리”이다.",
+   "hint": "tomorrow는 언제일까?",
+   "tags": [
+    "letter"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "내일 다리에서 만난다",
+    "어제 다리에서 만났다",
+    "오늘 배에서 만난다",
+    "내일 다리를 고친다"
+   ],
+   "answer": "내일 다리에서 만난다"
+  },
+  {
+   "id": "eng-014",
+   "subject": "english",
+   "grade": 6,
+   "unit": "미래의 계획",
+   "objective": "계획을 묻고 답한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“What are you going to do?”에 알맞은 대답은?",
+   "explanation": "be going to는 앞으로의 계획을 말한다. “나는 농부를 도울 거야.”",
+   "hint": "앞으로 할 일을 말한 문장을 찾자.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "I'm going to help the farmer.",
+    "I helped him yesterday.",
+    "He is a farmer.",
+    "It was fun."
+   ],
+   "answer": "I'm going to help the farmer."
+  },
+  {
+   "id": "eng-015",
+   "subject": "english",
+   "grade": 6,
+   "unit": "비교하기",
+   "objective": "비교 표현을 이해한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“The wolf is faster than the bear.” 옳은 설명은?",
+   "explanation": "faster than은 “~보다 더 빠른”이라는 뜻이다.",
+   "hint": "than 뒤에 오는 것이 비교하는 대상이다.",
+   "tags": [
+    "compare"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "늑대가 곰보다 빠르다",
+    "곰이 늑대보다 빠르다",
+    "늑대와 곰은 똑같이 빠르다",
+    "늑대가 곰보다 크다"
+   ],
+   "answer": "늑대가 곰보다 빠르다"
+  },
+  {
+   "id": "eng-016",
+   "subject": "english",
+   "grade": 6,
+   "unit": "비교하기",
+   "objective": "비교 표현을 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“Ur is taller than Theo. Theo is taller than Noa.” 가장 키가 작은 사람은?",
+   "explanation": "우르가 테오보다, 테오가 노아보다 크다. 가장 작은 사람은 노아이다.",
+   "hint": "키가 큰 순서대로 이름을 써 보자.",
+   "tags": [
+    "compare",
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "Noa",
+    "Ur",
+    "Theo",
+    "알 수 없다"
+   ],
+   "answer": "Noa"
+  },
+  {
+   "id": "eng-017",
+   "subject": "english",
+   "grade": 6,
+   "unit": "까닭 묻기",
+   "objective": "까닭을 묻고 답한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“Why are you sad?”에 알맞은 대답은?",
+   "explanation": "Why는 까닭을 묻는 말이고 Because로 답한다.",
+   "hint": "“왜냐하면”에 해당하는 낱말을 찾자.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "Because I lost my dog.",
+    "At five o'clock.",
+    "In the forest.",
+    "By ship."
+   ],
+   "answer": "Because I lost my dog."
+  },
+  {
+   "id": "eng-018",
+   "subject": "english",
+   "grade": 6,
+   "unit": "까닭 묻기",
+   "objective": "감정 낱말을 안다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "낱말과 뜻을 이어 보자.",
+   "explanation": "감정을 나타내는 낱말을 알면 상대의 마음을 이해하기 쉽다.",
+   "hint": "proud는 무언가를 해냈을 때의 마음이다.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "angry",
+     "화난"
+    ],
+    [
+     "tired",
+     "피곤한"
+    ],
+    [
+     "proud",
+     "자랑스러운"
+    ],
+    [
+     "afraid",
+     "두려운"
+    ]
+   ],
+   "answer": [
+    [
+     "angry",
+     "화난"
+    ],
+    [
+     "tired",
+     "피곤한"
+    ],
+    [
+     "proud",
+     "자랑스러운"
+    ],
+    [
+     "afraid",
+     "두려운"
+    ]
+   ]
+  },
+  {
+   "id": "eng-019",
+   "subject": "english",
+   "grade": 6,
+   "unit": "충고하기",
+   "objective": "충고 표현을 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "약초사가 말한다. “You should drink warm water.” 무엇을 하라는 말일까?",
+   "explanation": "should는 “~하는 것이 좋겠다”는 충고를 나타낸다.",
+   "hint": "drink와 warm의 뜻을 떠올려 보자.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "따뜻한 물을 마시라는 것",
+    "찬물로 씻으라는 것",
+    "물을 데우지 말라는 것",
+    "잠을 자라는 것"
+   ],
+   "answer": "따뜻한 물을 마시라는 것"
+  },
+  {
+   "id": "eng-020",
+   "subject": "english",
+   "grade": 6,
+   "unit": "충고하기",
+   "objective": "알맞은 충고를 고른다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“I have a headache.”라고 말하는 사람에게 알맞은 충고는?",
+   "explanation": "headache는 “두통”이다. “좀 쉬는 게 좋겠어요.”가 알맞다.",
+   "hint": "head와 ache가 합쳐진 낱말이다.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "You should get some rest.",
+    "You should run fast.",
+    "You are welcome.",
+    "Nice to meet you."
+   ],
+   "answer": "You should get some rest."
+  },
+  {
+   "id": "eng-021",
+   "subject": "english",
+   "grade": 5,
+   "unit": "날짜와 계절",
+   "objective": "날짜를 말한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“The festival is on May 5th.” 축제는 언제일까?",
+   "explanation": "May는 5월, 5th는 5일이다.",
+   "hint": "March는 3월, May는 5월이다.",
+   "tags": [
+    "time"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "5월 5일",
+    "3월 5일",
+    "8월 5일",
+    "5월 15일"
+   ],
+   "answer": "5월 5일"
+  },
+  {
+   "id": "eng-022",
+   "subject": "english",
+   "grade": 5,
+   "unit": "날짜와 계절",
+   "objective": "날씨를 말한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "선장이 말한다. “It is windy and rainy today.” 오늘 날씨는?",
+   "explanation": "windy는 바람 부는, rainy는 비 오는이라는 뜻이다.",
+   "hint": "wind와 rain에 y가 붙었다.",
+   "tags": [
+    "weather"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "바람 불고 비가 온다",
+    "맑고 따뜻하다",
+    "눈이 온다",
+    "구름만 끼었다"
+   ],
+   "answer": "바람 불고 비가 온다"
+  },
+  {
+   "id": "eng-023",
+   "subject": "english",
+   "grade": 6,
+   "unit": "직업과 하는 일",
+   "objective": "직업 낱말을 안다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "직업과 하는 일을 이어 보자.",
+   "explanation": "많은 직업 이름이 동작에 -er을 붙여 만들어진다.",
+   "hint": "write + er은 무엇일까?",
+   "tags": [
+    "vocab"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "farmer",
+     "곡식을 기른다"
+    ],
+    [
+     "doctor",
+     "아픈 사람을 돌본다"
+    ],
+    [
+     "writer",
+     "글을 쓴다"
+    ],
+    [
+     "teacher",
+     "학생을 가르친다"
+    ]
+   ],
+   "answer": [
+    [
+     "farmer",
+     "곡식을 기른다"
+    ],
+    [
+     "doctor",
+     "아픈 사람을 돌본다"
+    ],
+    [
+     "writer",
+     "글을 쓴다"
+    ],
+    [
+     "teacher",
+     "학생을 가르친다"
+    ]
+   ]
+  },
+  {
+   "id": "eng-024",
+   "subject": "english",
+   "grade": 6,
+   "unit": "짧은 글 읽기",
+   "objective": "짧은 글을 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "쪽지: “The key is under the blue pot. Do not tell anyone.” 열쇠는 어디에 있을까?",
+   "explanation": "under는 “아래에”라는 뜻이다. “아무에게도 말하지 마.”라고 덧붙였다.",
+   "hint": "under와 in을 구별하자.",
+   "tags": [
+    "letter"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "파란 항아리 아래",
+    "파란 항아리 안",
+    "빨간 항아리 옆",
+    "문 위"
+   ],
+   "answer": "파란 항아리 아래"
+  },
+  {
+   "id": "eng-025",
+   "subject": "english",
+   "grade": 6,
+   "unit": "짧은 글 읽기",
+   "objective": "짧은 글을 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“Three ships came. Two ships left. One ship is still here.” 지금 항구에 있는 배는?",
+   "explanation": "세 척이 와서 두 척이 떠났다. still here는 “아직 여기 있다”는 뜻이다.",
+   "hint": "마지막 문장을 다시 읽어 보자.",
+   "tags": [
+    "letter"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "한 척",
+    "두 척",
+    "세 척",
+    "없다"
+   ],
+   "answer": "한 척"
+  },
+  {
+   "id": "eng-026",
+   "subject": "english",
+   "grade": 6,
+   "unit": "짧은 글 읽기",
+   "objective": "글의 목적을 파악한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "“Dear Mina, Thank you for the soup. I feel much better now. Your friend, Rolf” 이 편지를 쓴 까닭은?",
+   "explanation": "Thank you for ~는 고마움을 나타낸다. feel better는 “몸이 나아지다”라는 뜻이다.",
+   "hint": "두 번째 문장의 첫머리를 보자.",
+   "tags": [
+    "letter"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "수프를 받은 고마움을 전하려고",
+    "수프를 사 달라고 부탁하려고",
+    "만날 약속을 정하려고",
+    "잘못을 사과하려고"
+   ],
+   "answer": "수프를 받은 고마움을 전하려고"
+  },
+  {
+   "id": "eng-027",
+   "subject": "english",
+   "grade": 5,
+   "unit": "위치 말하기",
+   "objective": "위치 표현을 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“The cat is between two boxes.” 고양이는 어디 있을까?",
+   "explanation": "between은 “~ 사이에”라는 뜻이다.",
+   "hint": "상자가 두 개라고 했다.",
+   "tags": [
+    "vocab"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "두 상자 사이",
+    "상자 위",
+    "상자 안",
+    "상자 뒤"
+   ],
+   "answer": "두 상자 사이"
+  },
+  {
+   "id": "eng-028",
+   "subject": "english",
+   "grade": 5,
+   "unit": "위치 말하기",
+   "objective": "지시를 따른다",
+   "difficulty": 2,
+   "type": "order",
+   "question": "“First, open the box. Next, take the key. Then, close the box. Finally, go to the door.” 순서대로 놓아 보자.",
+   "explanation": "First, Next, Then, Finally는 순서를 나타내는 말이다.",
+   "hint": "First는 “첫째로”라는 뜻이다.",
+   "tags": [
+    "sign"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "상자를 연다",
+    "열쇠를 꺼낸다",
+    "상자를 닫는다",
+    "문으로 간다"
+   ],
+   "answer": [
+    "상자를 연다",
+    "열쇠를 꺼낸다",
+    "상자를 닫는다",
+    "문으로 간다"
+   ]
+  },
+  {
+   "id": "eng-029",
+   "subject": "english",
+   "grade": 6,
+   "unit": "제안하기",
+   "objective": "제안하는 말을 이해한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "“Let's cross the river together.”는 무슨 뜻일까?",
+   "explanation": "Let's는 “~하자”고 제안할 때 쓴다.",
+   "hint": "together는 “함께”라는 뜻이다.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "함께 강을 건너자",
+    "혼자 강을 건너라",
+    "강을 건너지 마라",
+    "강을 건넜니?"
+   ],
+   "answer": "함께 강을 건너자"
+  },
+  {
+   "id": "eng-030",
+   "subject": "english",
+   "grade": 6,
+   "unit": "제안하기",
+   "objective": "초대에 답한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "“Would you like to come to my house?”를 정중하게 거절하는 말은?",
+   "explanation": "I'm sorry를 앞에 붙이면 정중한 거절이 된다.",
+   "hint": "미안함을 먼저 나타낸 말을 찾자.",
+   "tags": [
+    "dialogue"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "I'm sorry, but I can't.",
+    "Sure, I'd love to.",
+    "That's my house.",
+    "How do you do?"
+   ],
+   "answer": "I'm sorry, but I can't."
+  },
+  {
+   "id": "pra-001",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "식생활",
+   "objective": "식품군을 안다",
+   "difficulty": 1,
+   "type": "match",
+   "question": "식품과 주로 들어 있는 영양소를 이어 보자.",
+   "explanation": "여러 식품을 골고루 먹어야 필요한 영양소를 고르게 얻을 수 있다.",
+   "hint": "힘을 내는 데 쓰는 곡식에는 무엇이 많을까?",
+   "tags": [
+    "food"
+   ],
+   "gameplay": "insight",
+   "pairs": [
+    [
+     "밥",
+     "탄수화물"
+    ],
+    [
+     "생선",
+     "단백질"
+    ],
+    [
+     "버터",
+     "지방"
+    ],
+    [
+     "시금치",
+     "비타민과 무기질"
+    ]
+   ],
+   "answer": [
+    [
+     "밥",
+     "탄수화물"
+    ],
+    [
+     "생선",
+     "단백질"
+    ],
+    [
+     "버터",
+     "지방"
+    ],
+    [
+     "시금치",
+     "비타민과 무기질"
+    ]
+   ]
+  },
+  {
+   "id": "pra-002",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "식생활",
+   "objective": "균형 잡힌 식사를 고른다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "긴 여행을 떠나기 전 가장 균형 잡힌 식사는?",
+   "explanation": "탄수화물, 단백질, 비타민과 무기질이 고루 들어 있는 식사가 알맞다.",
+   "hint": "한 가지 음식에 치우치지 않은 것을 찾자.",
+   "tags": [
+    "food"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "잡곡밥, 생선구이, 나물, 과일",
+    "사탕과 과자",
+    "고기만 가득",
+    "빵과 잼만"
+   ],
+   "answer": "잡곡밥, 생선구이, 나물, 과일"
+  },
+  {
+   "id": "pra-003",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "식생활",
+   "objective": "식품을 안전하게 보관한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "날고기를 자른 도마를 씻지 않고 과일을 자르면 안 되는 까닭은?",
+   "explanation": "익히지 않고 먹는 음식에 세균이 옮으면 배탈이 날 수 있다. 도마와 칼은 나누어 쓰거나 깨끗이 씻는다.",
+   "hint": "과일은 익혀 먹을까, 날로 먹을까?",
+   "tags": [
+    "food",
+    "safety"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "고기의 세균이 과일로 옮을 수 있어서",
+    "과일이 싱거워져서",
+    "도마가 무거워져서",
+    "칼이 무뎌져서"
+   ],
+   "answer": "고기의 세균이 과일로 옮을 수 있어서"
+  },
+  {
+   "id": "pra-004",
+   "subject": "practical",
+   "grade": 6,
+   "unit": "식생활",
+   "objective": "조리 순서를 안다",
+   "difficulty": 2,
+   "type": "order",
+   "question": "밥을 짓는 순서대로 놓아 보자.",
+   "explanation": "씻기, 불리기, 끓이기, 뜸 들이기 순서로 해야 고르게 익는다.",
+   "hint": "뜸은 언제 들일까?",
+   "tags": [
+    "food"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "쌀을 씻는다",
+    "쌀을 물에 불린다",
+    "물을 맞추어 불에 올린다",
+    "불을 끄고 뜸을 들인다"
+   ],
+   "answer": [
+    "쌀을 씻는다",
+    "쌀을 물에 불린다",
+    "물을 맞추어 불에 올린다",
+    "불을 끄고 뜸을 들인다"
+   ]
+  },
+  {
+   "id": "pra-005",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "의생활",
+   "objective": "바느질 도구를 안다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "단추를 달고 난 뒤 실이 풀리지 않게 하려면?",
+   "explanation": "바느질의 끝에서는 매듭을 지어 실이 빠지지 않게 한다.",
+   "hint": "처음과 끝에 꼭 해야 하는 일이 있다.",
+   "tags": [
+    "craft"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "매듭을 짓는다",
+    "실을 길게 남긴다",
+    "물에 적신다",
+    "단추를 하나 더 단다"
+   ],
+   "answer": "매듭을 짓는다"
+  },
+  {
+   "id": "pra-006",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "의생활",
+   "objective": "옷을 알맞게 관리한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "모닥불 옆에서 털옷을 말릴 때 주의할 점은?",
+   "explanation": "옷이 불에 너무 가까우면 탈 수 있다. 바람이 통하는 곳에 펴서 말린다.",
+   "hint": "불과 옷의 거리를 생각하자.",
+   "tags": [
+    "craft",
+    "safety"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "불에서 충분히 떨어뜨려 놓는다",
+    "불 바로 위에 건다",
+    "기름을 바른다",
+    "돌돌 말아 둔다"
+   ],
+   "answer": "불에서 충분히 떨어뜨려 놓는다"
+  },
+  {
+   "id": "pra-007",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "자원 관리",
+   "objective": "용돈을 계획한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "한 달 용돈 600닢 가운데 1/3은 저축하고, 남은 돈의 절반으로 책을 샀다. 책값은 얼마일까?",
+   "explanation": "저축 200닢, 남은 돈 400닢, 그 절반은 200닢이다.",
+   "hint": "먼저 저축하고 남은 돈을 구하자.",
+   "tags": [
+    "trade",
+    "economy"
+   ],
+   "gameplay": "insight",
+   "answer": 200
+  },
+  {
+   "id": "pra-008",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "자원 관리",
+   "objective": "시간을 관리한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "할 일이 많을 때 가장 먼저 해야 할 일은?",
+   "explanation": "할 일을 중요한 정도와 급한 정도에 따라 나누면 시간을 알차게 쓸 수 있다.",
+   "hint": "미루면 큰일 나는 일은 무엇일까?",
+   "tags": [
+    "plan"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "중요하고 급한 일",
+    "가장 재미있는 일",
+    "가장 오래 걸리는 일",
+    "아무것이나"
+   ],
+   "answer": "중요하고 급한 일"
+  },
+  {
+   "id": "pra-009",
+   "subject": "practical",
+   "grade": 6,
+   "unit": "자원 관리",
+   "objective": "합리적으로 소비한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "물건을 사기 전에 스스로에게 할 질문으로 가장 알맞은 것은?",
+   "explanation": "필요한 것과 원하는 것을 구별하고, 예산과 품질을 따져 고르는 것이 합리적인 소비이다.",
+   "hint": "충동적으로 사지 않으려면?",
+   "tags": [
+    "economy",
+    "plan"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "나에게 꼭 필요한가?",
+    "친구도 가지고 있나?",
+    "포장이 예쁜가?",
+    "가장 비싼가?"
+   ],
+   "answer": "나에게 꼭 필요한가?"
+  },
+  {
+   "id": "pra-010",
+   "subject": "practical",
+   "grade": 6,
+   "unit": "기술과 만들기",
+   "objective": "도구를 안전하게 쓴다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "톱으로 나무를 자를 때 올바른 방법은?",
+   "explanation": "재료가 흔들리면 톱이 튀어 다칠 수 있다. 고정하고 보호 장비를 갖춘다.",
+   "hint": "재료가 움직이면 어떤 일이 생길까?",
+   "tags": [
+    "craft",
+    "safety"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "나무를 단단히 고정하고 자른다",
+    "나무를 손에 들고 자른다",
+    "눈을 감고 자른다",
+    "장갑 없이 톱날을 잡는다"
+   ],
+   "answer": "나무를 단단히 고정하고 자른다"
+  },
+  {
+   "id": "pra-011",
+   "subject": "practical",
+   "grade": 6,
+   "unit": "기술과 만들기",
+   "objective": "만들기 과정을 안다",
+   "difficulty": 2,
+   "type": "order",
+   "question": "새집을 만드는 순서대로 놓아 보자.",
+   "explanation": "구상, 설계, 재료 준비와 자르기, 조립과 마무리의 순서로 만든다.",
+   "hint": "자르기 전에 무엇이 있어야 정확할까?",
+   "tags": [
+    "craft"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "쓰임과 크기를 정해 구상한다",
+    "설계도를 그린다",
+    "재료를 재고 자른다",
+    "조립하고 다듬는다"
+   ],
+   "answer": [
+    "쓰임과 크기를 정해 구상한다",
+    "설계도를 그린다",
+    "재료를 재고 자른다",
+    "조립하고 다듬는다"
+   ]
+  },
+  {
+   "id": "pra-012",
+   "subject": "practical",
+   "grade": 6,
+   "unit": "기술과 만들기",
+   "objective": "기계의 원리를 안다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "큰 톱니바퀴 하나와 작은 톱니바퀴 하나가 맞물려 돈다. 작은 톱니바퀴는 큰 것보다?",
+   "explanation": "톱니 수가 적은 작은 바퀴는 큰 바퀴가 한 번 돌 때 여러 번 돈다.",
+   "hint": "큰 톱니 40개, 작은 톱니 10개라면 몇 번 돌까?",
+   "tags": [
+    "craft",
+    "motion"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "더 빨리 돈다",
+    "더 느리게 돈다",
+    "같은 빠르기로 돈다",
+    "돌지 않는다"
+   ],
+   "answer": "더 빨리 돈다"
+  },
+  {
+   "id": "pra-013",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "생활 속 동식물",
+   "objective": "식물을 가꾼다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "화분에 물을 줄 때 알맞은 방법은?",
+   "explanation": "식물마다 필요한 물의 양이 다르다. 너무 자주 주면 뿌리가 썩을 수 있다.",
+   "hint": "손가락으로 겉흙을 만져 보자.",
+   "tags": [
+    "plant"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "흙이 말랐는지 보고 흠뻑 준다",
+    "날마다 많이 준다",
+    "잎이 시든 뒤에만 준다",
+    "한밤중에 얼음물을 준다"
+   ],
+   "answer": "흙이 말랐는지 보고 흠뻑 준다"
+  },
+  {
+   "id": "pra-014",
+   "subject": "practical",
+   "grade": 5,
+   "unit": "생활 속 동식물",
+   "objective": "동물을 책임 있게 돌본다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "반려동물을 돌보는 사람의 태도로 알맞은 것은?",
+   "explanation": "반려동물은 생명이므로 먹이, 청결, 건강을 꾸준히 돌보아야 한다.",
+   "hint": "생명을 맡는다는 것은 무슨 뜻일까?",
+   "tags": [
+    "life"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "건강을 살피고 끝까지 책임진다",
+    "귀찮아지면 다른 사람에게 준다",
+    "사람 음식만 먹인다",
+    "혼자 오래 둔다"
+   ],
+   "answer": "건강을 살피고 끝까지 책임진다"
+  },
+  {
+   "id": "pra-015",
+   "subject": "practical",
+   "grade": 6,
+   "unit": "정보와 발명",
+   "objective": "발명 기법을 안다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "연필에 지우개를 붙인 발명은 어떤 생각에서 나왔을까?",
+   "explanation": "두 물건을 더해 더 편리한 물건을 만드는 것은 대표적인 발명 방법이다.",
+   "hint": "원래 따로 있던 것은 무엇일까?",
+   "tags": [
+    "craft",
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "서로 다른 두 물건을 더하기",
+    "크기를 줄이기",
+    "재료 바꾸기",
+    "모양 뒤집기"
+   ],
+   "answer": "서로 다른 두 물건을 더하기"
+  },
+  {
+   "id": "log-001",
+   "subject": "logic",
+   "grade": 5,
+   "unit": "조건 추리",
+   "objective": "조건을 정리해 추리한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "이다, 테오, 하나가 한 줄로 걷는다. 테오는 맨 앞이 아니다. 하나는 이다 바로 뒤에 있고, 테오는 맨 뒤이다. 맨 앞은?",
+   "explanation": "테오가 맨 뒤이고 하나가 이다 바로 뒤이므로 이다, 하나, 테오 순서이다.",
+   "hint": "자리를 세 칸 그리고 확실한 사람부터 넣어 보자.",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "이다",
+    "테오",
+    "하나",
+    "알 수 없다"
+   ],
+   "answer": "이다"
+  },
+  {
+   "id": "log-002",
+   "subject": "logic",
+   "grade": 5,
+   "unit": "조건 추리",
+   "objective": "참과 거짓을 추리한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "상자 셋 가운데 하나에만 열쇠가 있다. 빨간 상자: “열쇠는 여기 있다.” 파란 상자: “열쇠는 여기 없다.” 초록 상자: “열쇠는 빨간 상자에 없다.” 세 문장 가운데 하나만 참이라면 열쇠는?",
+   "explanation": "파란 상자에 있다면 빨강은 거짓, 파랑도 거짓, 초록만 참이다. 조건에 맞는다.",
+   "hint": "열쇠가 각 상자에 있다고 가정하고 참인 문장을 세어 보자.",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "파란 상자",
+    "빨간 상자",
+    "초록 상자",
+    "알 수 없다"
+   ],
+   "answer": "파란 상자"
+  },
+  {
+   "id": "log-003",
+   "subject": "logic",
+   "grade": 5,
+   "unit": "규칙 찾기",
+   "objective": "규칙을 찾는다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "불빛이 빨강, 파랑, 파랑, 빨강, 파랑, 파랑, …으로 깜박인다. 열 번째 불빛은?",
+   "explanation": "세 개씩 되풀이된다. 열 번째는 9개(3묶음) 다음 첫 번째이므로 빨강이다.",
+   "hint": "몇 개씩 되풀이되는지 묶어 보자.",
+   "tags": [
+    "pattern"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "빨강",
+    "파랑",
+    "꺼짐",
+    "초록"
+   ],
+   "answer": "빨강"
+  },
+  {
+   "id": "log-004",
+   "subject": "logic",
+   "grade": 5,
+   "unit": "규칙 찾기",
+   "objective": "수의 규칙을 찾는다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "1, 1, 2, 3, 5, 8, □. 앞의 두 수를 더하면 다음 수가 된다. □에 알맞은 수는?",
+   "explanation": "5 + 8 = 13이다.",
+   "hint": "바로 앞의 두 수를 찾자.",
+   "tags": [
+    "pattern"
+   ],
+   "gameplay": "insight",
+   "answer": 13
+  },
+  {
+   "id": "log-005",
+   "subject": "logic",
+   "grade": 6,
+   "unit": "조건 추리",
+   "objective": "문장의 관계를 안다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "“비가 오면 다리가 닫힌다.” 이 말이 참일 때, 반드시 참인 것은?",
+   "explanation": "비가 오는데 다리가 열려 있을 수는 없다. 그러나 다리는 다른 까닭으로도 닫힐 수 있다.",
+   "hint": "다리가 닫히는 다른 까닭이 있을 수도 있을까?",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "다리가 열려 있으면 비가 오지 않는다",
+    "다리가 닫혀 있으면 비가 온다",
+    "비가 오지 않으면 다리가 열린다",
+    "다리는 언제나 닫혀 있다"
+   ],
+   "answer": "다리가 열려 있으면 비가 오지 않는다"
+  },
+  {
+   "id": "log-006",
+   "subject": "logic",
+   "grade": 5,
+   "unit": "전략 세우기",
+   "objective": "효율적인 방법을 찾는다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "강가에 네 사람이 있다. 배에는 두 사람까지 탈 수 있고, 배를 되돌려 올 사람이 있어야 한다. 네 사람이 모두 건너려면 배가 강을 적어도 몇 번 가로질러야 할까?",
+   "explanation": "두 사람이 가고 한 사람이 돌아오기를 되풀이한다. 가기 3번, 돌아오기 2번으로 모두 5번이다.",
+   "hint": "한 번 갔다 오면 실제로 몇 명이 옮겨질까?",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "answer": 5
+  },
+  {
+   "id": "log-007",
+   "subject": "logic",
+   "grade": 6,
+   "unit": "전략 세우기",
+   "objective": "최악의 경우를 생각한다",
+   "difficulty": 3,
+   "type": "num",
+   "question": "주머니에 검은 장갑과 흰 장갑이 섞여 있다. 보지 않고 꺼내어 같은 색 두 짝을 반드시 얻으려면 적어도 몇 짝을 꺼내야 할까? (왼쪽과 오른쪽은 구별하지 않는다)",
+   "explanation": "두 짝을 꺼내면 색이 다를 수 있다. 세 짝을 꺼내면 색이 두 가지뿐이므로 반드시 같은 색이 있다.",
+   "hint": "가장 운이 나쁜 경우를 생각하자.",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "answer": 3
+  },
+  {
+   "id": "log-008",
+   "subject": "logic",
+   "grade": 5,
+   "unit": "경우의 수",
+   "objective": "빠짐없이 센다",
+   "difficulty": 1,
+   "type": "num",
+   "question": "외투 3벌과 장화 2켤레가 있다. 외투와 장화를 하나씩 골라 입는 방법은 모두 몇 가지일까?",
+   "explanation": "외투마다 장화를 2가지씩 고를 수 있으므로 3×2 = 6가지이다.",
+   "hint": "표나 나뭇가지 그림으로 그려 보자.",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "answer": 6
+  },
+  {
+   "id": "log-009",
+   "subject": "logic",
+   "grade": 6,
+   "unit": "경우의 수",
+   "objective": "순서를 생각해 센다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "깃발 세 개(빨강, 파랑, 노랑)를 한 줄로 거는 방법은 모두 몇 가지일까?",
+   "explanation": "첫 자리 3가지, 둘째 자리 2가지, 셋째 자리 1가지이므로 3×2×1 = 6가지이다.",
+   "hint": "첫 자리에 빨강을 놓고 나머지를 세어 보자.",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "answer": 6
+  },
+  {
+   "id": "log-010",
+   "subject": "logic",
+   "grade": 5,
+   "unit": "절차적 사고",
+   "objective": "명령을 차례대로 실행한다",
+   "difficulty": 1,
+   "type": "mc",
+   "question": "태엽 인형이 북쪽을 보고 있다. “오른쪽으로 돌기, 오른쪽으로 돌기, 왼쪽으로 돌기”를 하면 어느 쪽을 볼까? (한 번에 90°)",
+   "explanation": "북, 동, 남, 다시 왼쪽으로 돌아 동쪽을 본다.",
+   "hint": "한 번 돌 때마다 방향을 적어 보자.",
+   "tags": [
+    "code"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "동쪽",
+    "서쪽",
+    "남쪽",
+    "북쪽"
+   ],
+   "answer": "동쪽"
+  },
+  {
+   "id": "log-011",
+   "subject": "logic",
+   "grade": 5,
+   "unit": "절차적 사고",
+   "objective": "반복을 이해한다",
+   "difficulty": 2,
+   "type": "num",
+   "question": "인형에게 “앞으로 2칸, 뒤로 1칸”을 다섯 번 되풀이하게 했다. 처음 자리에서 몇 칸 앞에 있을까?",
+   "explanation": "한 번 되풀이할 때마다 1칸씩 앞으로 간다. 다섯 번이면 5칸이다.",
+   "hint": "한 번 되풀이하면 결국 몇 칸 갈까?",
+   "tags": [
+    "code"
+   ],
+   "gameplay": "insight",
+   "answer": 5
+  },
+  {
+   "id": "log-012",
+   "subject": "logic",
+   "grade": 6,
+   "unit": "절차적 사고",
+   "objective": "조건 명령을 이해한다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "문지기 인형의 규칙: “수가 10보다 크면 반으로 나눈다. 그렇지 않으면 3을 더한다.” 16을 넣으면 나오는 수는?",
+   "explanation": "16은 10보다 크므로 반으로 나누어 8이 된다.",
+   "hint": "16이 조건에 맞는지 먼저 확인하자.",
+   "tags": [
+    "code"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "8",
+    "19",
+    "13",
+    "3"
+   ],
+   "answer": "8"
+  },
+  {
+   "id": "log-013",
+   "subject": "logic",
+   "grade": 6,
+   "unit": "규칙 찾기",
+   "objective": "암호를 푼다",
+   "difficulty": 2,
+   "type": "mc",
+   "question": "‘가’를 ‘나’로, ‘나’를 ‘다’로 한 칸씩 밀어 쓴 암호가 있다. “나무”의 ‘나’는 어떤 글자로 적혔을까?",
+   "explanation": "가, 나, 다, 라 순서로 한 칸 밀면 ‘나’는 ‘다’가 된다.",
+   "hint": "가나다 순서를 써 보자.",
+   "tags": [
+    "pattern",
+    "code"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "다",
+    "가",
+    "라",
+    "마"
+   ],
+   "answer": "다"
+  },
+  {
+   "id": "log-014",
+   "subject": "logic",
+   "grade": 6,
+   "unit": "조건 추리",
+   "objective": "표로 정리해 추리한다",
+   "difficulty": 3,
+   "type": "mc",
+   "question": "바스코, 자이라, 우르는 차, 우유, 물 가운데 서로 다른 것을 마신다. 바스코는 우유를 마시지 않는다. 자이라는 물을 마신다. 우유를 마시는 사람은?",
+   "explanation": "자이라는 물, 바스코는 우유가 아니므로 차, 남은 우르가 우유를 마신다.",
+   "hint": "확실한 자이라부터 표에 적자.",
+   "tags": [
+    "logic"
+   ],
+   "gameplay": "insight",
+   "choices": [
+    "우르",
+    "바스코",
+    "자이라",
+    "아무도 없다"
+   ],
+   "answer": "우르"
+  }
+ ]
+}
